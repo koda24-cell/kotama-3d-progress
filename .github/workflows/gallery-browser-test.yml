@@ -280,17 +280,28 @@ jobs:
               await shop.goto('http://127.0.0.1:8765/shop.html');
               const sword=shop.locator('article[data-id="sword"]');
               await sword.getByText('割当先：冒険者の剣',{exact:false}).waitFor();
-              await sword.locator('summary').click();
+              if(await sword.locator('details').count())throw Error('comparison must not be collapsible');
+              if(!await sword.locator('.shop-comparison').isVisible())throw Error('comparison must be visible without click');
+              for(const btn of await sword.locator('.shop-variants button').all())if(!await btn.isVisible())throw Error('candidate hidden on initial load');
               if(await sword.locator('.shop-variants button').count()!==2||await sword.locator('.chosen').count()!==1)throw Error('shop candidate comparison');
               await sword.locator('.shop-variants button').nth(1).click();
               await shop.locator('#shopZoom[open]').waitFor();
               await shop.locator('#shopClose').click();
+              await shop.locator('button[data-view="gallery"]').click();
+              if(!await sword.locator('.shop-variants button').nth(1).isVisible())throw Error('candidate hidden in gallery');
+              await shop.locator('button[data-view="list"]').click();
+              await shop.setViewportSize({width:390,height:844});
+              if(!await sword.locator('.shop-variants button').nth(1).isVisible())throw Error('candidate hidden on mobile');
+              if(await shop.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1))throw Error('shop mobile overflow');
+              await shop.setViewportSize({width:1280,height:800});
               await shop.locator('a[data-workspace="shop"][data-key="category:missing"]').click();
               if(await sword.count())throw Error('missing filter includes assigned');
               await shop.locator('a[data-workspace="shop"][data-key="all"]').click();
               fail=true;await shop.locator('#refresh').click();
               await shop.getByText('配信取得失敗・前回データを保持',{exact:false}).waitFor();
               if(!await sword.getByText('割当先：冒険者の剣',{exact:false}).count())throw Error('last valid shop feed lost');
+              if(!await sword.locator('.shop-variants button').nth(1).isVisible())throw Error('candidate hidden after refresh');
+              await shop.screenshot({path:'shop-comparison-browser.png',fullPage:false});
               await shop.close();
 
 
@@ -312,4 +323,5 @@ jobs:
             *-cache-proof.png
             story-browser.png
             story-gap-browser.png
+            shop-comparison-browser.png
           retention-days: 14
