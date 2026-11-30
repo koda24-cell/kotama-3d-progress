@@ -1,0 +1,1031 @@
+{
+  "schema": 1,
+  "source_sha": "f2c4257f64fae0577e9da87bb25d5e94a8cb1665",
+  "items": [
+    {
+      "id": "return-scroll",
+      "name": "帰還の書",
+      "category": "healing"
+    },
+    {
+      "id": "hero-sword",
+      "name": "勇者の剣",
+      "category": "weapon"
+    },
+    {
+      "id": "sword",
+      "name": "冒険者の剣",
+      "category": "weapon"
+    },
+    {
+      "id": "great-sword",
+      "name": "炎の大剣",
+      "category": "weapon"
+    },
+    {
+      "id": "mage-staff",
+      "name": "見習いの杖",
+      "category": "weapon"
+    },
+    {
+      "id": "healer-staff",
+      "name": "祈りの杖",
+      "category": "weapon"
+    },
+    {
+      "id": "knuckles",
+      "name": "鍛錬の籠手",
+      "category": "weapon"
+    },
+    {
+      "id": "katana",
+      "name": "旅人の刀",
+      "category": "weapon"
+    },
+    {
+      "id": "iron-katana",
+      "name": "鋼の刀",
+      "category": "weapon"
+    },
+    {
+      "id": "leather-armor",
+      "name": "革の鎧",
+      "category": "armor"
+    },
+    {
+      "id": "iron-armor",
+      "name": "鉄の鎧",
+      "category": "armor"
+    },
+    {
+      "id": "shield",
+      "name": "木の盾",
+      "category": "armor"
+    },
+    {
+      "id": "charm-hp",
+      "name": "生命の護符",
+      "category": "accessory"
+    },
+    {
+      "id": "charm-atk",
+      "name": "剛力の護符",
+      "category": "accessory"
+    },
+    {
+      "id": "charm-magic",
+      "name": "魔力の護符",
+      "category": "accessory"
+    },
+    {
+      "id": "potion",
+      "name": "回復薬",
+      "category": "healing"
+    },
+    {
+      "id": "high-potion",
+      "name": "上級回復薬",
+      "category": "healing"
+    },
+    {
+      "id": "ether",
+      "name": "SPエーテル",
+      "category": "healing"
+    },
+    {
+      "id": "acc-hp-ring",
+      "name": "生命の指輪",
+      "category": "accessory"
+    },
+    {
+      "id": "acc-strength",
+      "name": "剛力の腕輪",
+      "category": "accessory"
+    },
+    {
+      "id": "acc-magic",
+      "name": "魔力の首飾り",
+      "category": "accessory"
+    },
+    {
+      "id": "acc-guardian",
+      "name": "守護のブローチ",
+      "category": "accessory"
+    },
+    {
+      "id": "acc-evasion",
+      "name": "回避のイヤリング",
+      "category": "accessory"
+    },
+    {
+      "id": "acc-sp-save",
+      "name": "魔力節約のお守り",
+      "category": "accessory"
+    },
+    {
+      "id": "acc-heal",
+      "name": "癒やしの指輪",
+      "category": "accessory"
+    },
+    {
+      "id": "acc-fire-resist",
+      "name": "火耐性のお守り",
+      "category": "accessory"
+    },
+    {
+      "id": "acc-break",
+      "name": "ブレイクの腕輪",
+      "category": "accessory"
+    },
+    {
+      "id": "acc-indomitable",
+      "name": "不屈のペンダント",
+      "category": "accessory"
+    },
+    {
+      "id": "acc-chaos-charm",
+      "name": "混沌の護符",
+      "category": "accessory"
+    },
+    {
+      "id": "iron-spear",
+      "name": "鉄の槍",
+      "category": "weapon"
+    },
+    {
+      "id": "knight-lance",
+      "name": "騎士の大槍",
+      "category": "weapon"
+    },
+    {
+      "id": "dagger",
+      "name": "短剣",
+      "category": "weapon"
+    },
+    {
+      "id": "assassin-dagger",
+      "name": "暗殺者の短剣",
+      "category": "weapon"
+    },
+    {
+      "id": "princess-rod",
+      "name": "王女の杖",
+      "category": "weapon"
+    },
+    {
+      "id": "flintlock",
+      "name": "火打ち銃",
+      "category": "weapon"
+    },
+    {
+      "id": "rifle",
+      "name": "ライフル",
+      "category": "weapon"
+    },
+    {
+      "id": "scythe",
+      "name": "死神の鎌",
+      "category": "weapon"
+    },
+    {
+      "id": "magic-sword",
+      "name": "魔法剣",
+      "category": "weapon"
+    },
+    {
+      "id": "forest-guard-sword",
+      "name": "樹守りの剣",
+      "category": "weapon"
+    },
+    {
+      "id": "thunder-hero-sword",
+      "name": "雷光の勇剣",
+      "category": "weapon"
+    },
+    {
+      "id": "iron-guard-blade",
+      "name": "鉄衛の剣",
+      "category": "weapon"
+    },
+    {
+      "id": "aegis-blade",
+      "name": "蒼盾の剣",
+      "category": "weapon"
+    },
+    {
+      "id": "blessing-staff",
+      "name": "祝福の杖",
+      "category": "weapon"
+    },
+    {
+      "id": "saint-staff",
+      "name": "聖樹の杖",
+      "category": "weapon"
+    },
+    {
+      "id": "battle-greatsword",
+      "name": "闘士の大剣",
+      "category": "weapon"
+    },
+    {
+      "id": "dragon-breaker",
+      "name": "竜砕き",
+      "category": "weapon"
+    },
+    {
+      "id": "crystal-wand",
+      "name": "晶石の魔杖",
+      "category": "weapon"
+    },
+    {
+      "id": "star-oracle-staff",
+      "name": "星詠みの杖",
+      "category": "weapon"
+    },
+    {
+      "id": "kagero-katana",
+      "name": "陽炎の刀",
+      "category": "weapon"
+    },
+    {
+      "id": "dragon-katana",
+      "name": "竜鱗の刀",
+      "category": "weapon"
+    },
+    {
+      "id": "shadow-dagger",
+      "name": "影縫いの短剣",
+      "category": "weapon"
+    },
+    {
+      "id": "nightfang-dagger",
+      "name": "夜牙の短剣",
+      "category": "weapon"
+    },
+    {
+      "id": "long-barrel-rifle",
+      "name": "長銃身ライフル",
+      "category": "weapon"
+    },
+    {
+      "id": "dragon-rifle",
+      "name": "竜骨ライフル",
+      "category": "weapon"
+    },
+    {
+      "id": "wyvern-lance",
+      "name": "飛竜の槍",
+      "category": "weapon"
+    },
+    {
+      "id": "sky-piercer-lance",
+      "name": "天穿ちの槍",
+      "category": "weapon"
+    },
+    {
+      "id": "royal-scepter",
+      "name": "王家の錫杖",
+      "category": "weapon"
+    },
+    {
+      "id": "queen-oracle",
+      "name": "女王の星杖",
+      "category": "weapon"
+    },
+    {
+      "id": "soul-scythe",
+      "name": "魂刈りの鎌",
+      "category": "weapon"
+    },
+    {
+      "id": "death-scythe",
+      "name": "冥府の大鎌",
+      "category": "weapon"
+    },
+    {
+      "id": "magitech-sword",
+      "name": "魔導機剣",
+      "category": "weapon"
+    },
+    {
+      "id": "astral-imperial-sword",
+      "name": "星導機剣",
+      "category": "weapon"
+    },
+    {
+      "id": "forest-ranger-armor",
+      "name": "樹守りの胸当て",
+      "category": "armor"
+    },
+    {
+      "id": "hero-guardian-armor",
+      "name": "勇護の鎧",
+      "category": "armor"
+    },
+    {
+      "id": "iron-knight-mail",
+      "name": "鉄衛の鎧",
+      "category": "armor"
+    },
+    {
+      "id": "aegis-plate",
+      "name": "蒼盾の重鎧",
+      "category": "armor"
+    },
+    {
+      "id": "herbalist-robe",
+      "name": "薬草師のローブ",
+      "category": "armor"
+    },
+    {
+      "id": "saint-vestment",
+      "name": "聖樹の法衣",
+      "category": "armor"
+    },
+    {
+      "id": "battle-plate",
+      "name": "闘士の胸甲",
+      "category": "armor"
+    },
+    {
+      "id": "dragon-war-plate",
+      "name": "竜砕きの重鎧",
+      "category": "armor"
+    },
+    {
+      "id": "sage-robe",
+      "name": "賢者のローブ",
+      "category": "armor"
+    },
+    {
+      "id": "archmage-robe",
+      "name": "大賢者のローブ",
+      "category": "armor"
+    },
+    {
+      "id": "shadow-cloak",
+      "name": "影走りの外套",
+      "category": "armor"
+    },
+    {
+      "id": "night-cloak",
+      "name": "夜渡りの外套",
+      "category": "armor"
+    },
+    {
+      "id": "gunner-coat",
+      "name": "射手の強化服",
+      "category": "armor"
+    },
+    {
+      "id": "sniper-armor",
+      "name": "狙撃手の装甲服",
+      "category": "armor"
+    },
+    {
+      "id": "lancer-mail",
+      "name": "槍騎兵の鎧",
+      "category": "armor"
+    },
+    {
+      "id": "wyvern-lancer-plate",
+      "name": "飛竜騎兵の重鎧",
+      "category": "armor"
+    },
+    {
+      "id": "royal-dress",
+      "name": "王族の礼装",
+      "category": "armor"
+    },
+    {
+      "id": "queen-regalia",
+      "name": "女王の宝衣",
+      "category": "armor"
+    },
+    {
+      "id": "reaper-mantle",
+      "name": "冥府の外套",
+      "category": "armor"
+    },
+    {
+      "id": "soul-shroud",
+      "name": "魂守りの衣",
+      "category": "armor"
+    },
+    {
+      "id": "magitech-coat",
+      "name": "魔導機関服",
+      "category": "armor"
+    },
+    {
+      "id": "imperial-armor",
+      "name": "帝国式魔導装甲",
+      "category": "armor"
+    },
+    {
+      "id": "kotama-weapon-01",
+      "name": "若葉の剣",
+      "category": "weapon"
+    },
+    {
+      "id": "kotama-weapon-02",
+      "name": "木漏れ日の剣",
+      "category": "weapon"
+    },
+    {
+      "id": "kotama-weapon-03",
+      "name": "翠風の剣",
+      "category": "weapon"
+    },
+    {
+      "id": "kotama-weapon-04",
+      "name": "森渡りの剣",
+      "category": "weapon"
+    },
+    {
+      "id": "kotama-weapon-05",
+      "name": "新緑の勇剣",
+      "category": "weapon"
+    },
+    {
+      "id": "kotama-weapon-06",
+      "name": "深森の剣",
+      "category": "weapon"
+    },
+    {
+      "id": "kotama-weapon-07",
+      "name": "蒼樹の剣",
+      "category": "weapon"
+    },
+    {
+      "id": "kotama-weapon-08",
+      "name": "雷樹の勇剣",
+      "category": "weapon"
+    },
+    {
+      "id": "kotama-weapon-09",
+      "name": "世界樹の剣",
+      "category": "weapon"
+    },
+    {
+      "id": "kotama-weapon-10",
+      "name": "星樹の勇剣",
+      "category": "weapon"
+    },
+    {
+      "id": "knight-weapon-01",
+      "name": "守備隊の剣",
+      "category": "weapon"
+    },
+    {
+      "id": "knight-weapon-02",
+      "name": "衛士の剣",
+      "category": "weapon"
+    },
+    {
+      "id": "knight-weapon-03",
+      "name": "鋼衛の剣",
+      "category": "weapon"
+    },
+    {
+      "id": "knight-weapon-04",
+      "name": "堅守の剣",
+      "category": "weapon"
+    },
+    {
+      "id": "knight-weapon-05",
+      "name": "城塞騎士剣",
+      "category": "weapon"
+    },
+    {
+      "id": "knight-weapon-06",
+      "name": "蒼壁の剣",
+      "category": "weapon"
+    },
+    {
+      "id": "knight-weapon-07",
+      "name": "守護者の剣",
+      "category": "weapon"
+    },
+    {
+      "id": "knight-weapon-08",
+      "name": "聖盾の剣",
+      "category": "weapon"
+    },
+    {
+      "id": "knight-weapon-09",
+      "name": "不落の騎士剣",
+      "category": "weapon"
+    },
+    {
+      "id": "knight-weapon-10",
+      "name": "王城の聖剣",
+      "category": "weapon"
+    },
+    {
+      "id": "healer-weapon-01",
+      "name": "薬草師の杖",
+      "category": "weapon"
+    },
+    {
+      "id": "healer-weapon-02",
+      "name": "祈りの木杖",
+      "category": "weapon"
+    },
+    {
+      "id": "healer-weapon-03",
+      "name": "清流の杖",
+      "category": "weapon"
+    },
+    {
+      "id": "healer-weapon-04",
+      "name": "癒光の杖",
+      "category": "weapon"
+    },
+    {
+      "id": "healer-weapon-05",
+      "name": "慈愛の杖",
+      "category": "weapon"
+    },
+    {
+      "id": "healer-weapon-06",
+      "name": "聖歌の杖",
+      "category": "weapon"
+    },
+    {
+      "id": "healer-weapon-07",
+      "name": "生命樹の杖",
+      "category": "weapon"
+    },
+    {
+      "id": "healer-weapon-08",
+      "name": "天使の杖",
+      "category": "weapon"
+    },
+    {
+      "id": "healer-weapon-09",
+      "name": "大聖樹の杖",
+      "category": "weapon"
+    },
+    {
+      "id": "healer-weapon-10",
+      "name": "黎明の聖杖",
+      "category": "weapon"
+    },
+    {
+      "id": "warrior-weapon-01",
+      "name": "訓練兵の大剣",
+      "category": "weapon"
+    },
+    {
+      "id": "warrior-weapon-02",
+      "name": "重鉄の大剣",
+      "category": "weapon"
+    },
+    {
+      "id": "warrior-weapon-03",
+      "name": "闘士の剣",
+      "category": "weapon"
+    },
+    {
+      "id": "warrior-weapon-04",
+      "name": "獅子の大剣",
+      "category": "weapon"
+    },
+    {
+      "id": "warrior-weapon-05",
+      "name": "猛将の大剣",
+      "category": "weapon"
+    },
+    {
+      "id": "warrior-weapon-06",
+      "name": "紅蓮の大剣",
+      "category": "weapon"
+    },
+    {
+      "id": "warrior-weapon-07",
+      "name": "覇者の大剣",
+      "category": "weapon"
+    },
+    {
+      "id": "warrior-weapon-08",
+      "name": "竜骨の大剣",
+      "category": "weapon"
+    },
+    {
+      "id": "warrior-weapon-09",
+      "name": "破軍の大剣",
+      "category": "weapon"
+    },
+    {
+      "id": "warrior-weapon-10",
+      "name": "剛覇の大剣",
+      "category": "weapon"
+    },
+    {
+      "id": "mage-weapon-01",
+      "name": "見習い魔杖",
+      "category": "weapon"
+    },
+    {
+      "id": "mage-weapon-02",
+      "name": "星砂の杖",
+      "category": "weapon"
+    },
+    {
+      "id": "mage-weapon-03",
+      "name": "蒼晶の杖",
+      "category": "weapon"
+    },
+    {
+      "id": "mage-weapon-04",
+      "name": "月影の魔杖",
+      "category": "weapon"
+    },
+    {
+      "id": "mage-weapon-05",
+      "name": "天文賢者の杖",
+      "category": "weapon"
+    },
+    {
+      "id": "mage-weapon-06",
+      "name": "氷晶の魔杖",
+      "category": "weapon"
+    },
+    {
+      "id": "mage-weapon-07",
+      "name": "雷鳴の杖",
+      "category": "weapon"
+    },
+    {
+      "id": "mage-weapon-08",
+      "name": "天球の魔杖",
+      "category": "weapon"
+    },
+    {
+      "id": "mage-weapon-09",
+      "name": "賢者の星杖",
+      "category": "weapon"
+    },
+    {
+      "id": "mage-weapon-10",
+      "name": "極光の魔杖",
+      "category": "weapon"
+    },
+    {
+      "id": "samurai-weapon-01",
+      "name": "木守りの小太刀",
+      "category": "weapon"
+    },
+    {
+      "id": "samurai-weapon-02",
+      "name": "鉄刃の小太刀",
+      "category": "weapon"
+    },
+    {
+      "id": "samurai-weapon-03",
+      "name": "風切りの刀",
+      "category": "weapon"
+    },
+    {
+      "id": "samurai-weapon-04",
+      "name": "月影の刀",
+      "category": "weapon"
+    },
+    {
+      "id": "samurai-weapon-05",
+      "name": "紅葉の太刀",
+      "category": "weapon"
+    },
+    {
+      "id": "samurai-weapon-06",
+      "name": "白銀の太刀",
+      "category": "weapon"
+    },
+    {
+      "id": "samurai-weapon-07",
+      "name": "雷切",
+      "category": "weapon"
+    },
+    {
+      "id": "samurai-weapon-08",
+      "name": "竜牙の太刀",
+      "category": "weapon"
+    },
+    {
+      "id": "samurai-weapon-09",
+      "name": "天叢雲の刀",
+      "category": "weapon"
+    },
+    {
+      "id": "samurai-weapon-10",
+      "name": "無双の太刀",
+      "category": "weapon"
+    },
+    {
+      "id": "assassin-weapon-01",
+      "name": "影走りの短剣",
+      "category": "weapon"
+    },
+    {
+      "id": "assassin-weapon-02",
+      "name": "毒蛇の短剣",
+      "category": "weapon"
+    },
+    {
+      "id": "assassin-weapon-03",
+      "name": "夜霧の短剣",
+      "category": "weapon"
+    },
+    {
+      "id": "assassin-weapon-04",
+      "name": "黒羽の短剣",
+      "category": "weapon"
+    },
+    {
+      "id": "assassin-weapon-05",
+      "name": "紫毒の刃",
+      "category": "weapon"
+    },
+    {
+      "id": "assassin-weapon-06",
+      "name": "月蝕の短剣",
+      "category": "weapon"
+    },
+    {
+      "id": "assassin-weapon-07",
+      "name": "幻影の双刃",
+      "category": "weapon"
+    },
+    {
+      "id": "assassin-weapon-08",
+      "name": "死線の短剣",
+      "category": "weapon"
+    },
+    {
+      "id": "assassin-weapon-09",
+      "name": "宵闇の刃",
+      "category": "weapon"
+    },
+    {
+      "id": "assassin-weapon-10",
+      "name": "無音の絶刃",
+      "category": "weapon"
+    },
+    {
+      "id": "gunner-weapon-01",
+      "name": "狩人の火縄銃",
+      "category": "weapon"
+    },
+    {
+      "id": "gunner-weapon-02",
+      "name": "軽量拳銃",
+      "category": "weapon"
+    },
+    {
+      "id": "gunner-weapon-03",
+      "name": "二連式銃",
+      "category": "weapon"
+    },
+    {
+      "id": "gunner-weapon-04",
+      "name": "狙撃銃",
+      "category": "weapon"
+    },
+    {
+      "id": "gunner-weapon-05",
+      "name": "連装銃",
+      "category": "weapon"
+    },
+    {
+      "id": "gunner-weapon-06",
+      "name": "鋼鉄ライフル",
+      "category": "weapon"
+    },
+    {
+      "id": "gunner-weapon-07",
+      "name": "魔導銃",
+      "category": "weapon"
+    },
+    {
+      "id": "gunner-weapon-08",
+      "name": "竜骨狙撃銃",
+      "category": "weapon"
+    },
+    {
+      "id": "gunner-weapon-09",
+      "name": "星砕きの銃",
+      "category": "weapon"
+    },
+    {
+      "id": "gunner-weapon-10",
+      "name": "終端狙撃砲",
+      "category": "weapon"
+    },
+    {
+      "id": "highlander-weapon-01",
+      "name": "木柄の長槍",
+      "category": "weapon"
+    },
+    {
+      "id": "highlander-weapon-02",
+      "name": "鉄穂の槍",
+      "category": "weapon"
+    },
+    {
+      "id": "highlander-weapon-03",
+      "name": "突撃槍",
+      "category": "weapon"
+    },
+    {
+      "id": "highlander-weapon-04",
+      "name": "騎兵の長槍",
+      "category": "weapon"
+    },
+    {
+      "id": "highlander-weapon-05",
+      "name": "飛竜騎士の槍",
+      "category": "weapon"
+    },
+    {
+      "id": "highlander-weapon-06",
+      "name": "蒼天の長槍",
+      "category": "weapon"
+    },
+    {
+      "id": "highlander-weapon-07",
+      "name": "竜穿ち",
+      "category": "weapon"
+    },
+    {
+      "id": "highlander-weapon-08",
+      "name": "天衝の槍",
+      "category": "weapon"
+    },
+    {
+      "id": "highlander-weapon-09",
+      "name": "星穿ちの槍",
+      "category": "weapon"
+    },
+    {
+      "id": "highlander-weapon-10",
+      "name": "神槍グングニル",
+      "category": "weapon"
+    },
+    {
+      "id": "princess-weapon-01",
+      "name": "宮廷の細杖",
+      "category": "weapon"
+    },
+    {
+      "id": "princess-weapon-02",
+      "name": "花冠の杖",
+      "category": "weapon"
+    },
+    {
+      "id": "princess-weapon-03",
+      "name": "祝福の錫杖",
+      "category": "weapon"
+    },
+    {
+      "id": "princess-weapon-04",
+      "name": "王都の杖",
+      "category": "weapon"
+    },
+    {
+      "id": "princess-weapon-05",
+      "name": "白百合の王杖",
+      "category": "weapon"
+    },
+    {
+      "id": "princess-weapon-06",
+      "name": "月桂の錫杖",
+      "category": "weapon"
+    },
+    {
+      "id": "princess-weapon-07",
+      "name": "聖歌の王杖",
+      "category": "weapon"
+    },
+    {
+      "id": "princess-weapon-08",
+      "name": "星冠の錫杖",
+      "category": "weapon"
+    },
+    {
+      "id": "princess-weapon-09",
+      "name": "女王の聖杖",
+      "category": "weapon"
+    },
+    {
+      "id": "princess-weapon-10",
+      "name": "天統の王杖",
+      "category": "weapon"
+    },
+    {
+      "id": "reaper-weapon-01",
+      "name": "刈取人の鎌",
+      "category": "weapon"
+    },
+    {
+      "id": "reaper-weapon-02",
+      "name": "黒鉄の鎌",
+      "category": "weapon"
+    },
+    {
+      "id": "reaper-weapon-03",
+      "name": "魂渡しの鎌",
+      "category": "weapon"
+    },
+    {
+      "id": "reaper-weapon-04",
+      "name": "呪紋の大鎌",
+      "category": "weapon"
+    },
+    {
+      "id": "reaper-weapon-05",
+      "name": "冥府の鎌",
+      "category": "weapon"
+    },
+    {
+      "id": "reaper-weapon-06",
+      "name": "怨嗟の大鎌",
+      "category": "weapon"
+    },
+    {
+      "id": "reaper-weapon-07",
+      "name": "常闇の鎌",
+      "category": "weapon"
+    },
+    {
+      "id": "reaper-weapon-08",
+      "name": "死神の大鎌",
+      "category": "weapon"
+    },
+    {
+      "id": "reaper-weapon-09",
+      "name": "終末の鎌",
+      "category": "weapon"
+    },
+    {
+      "id": "reaper-weapon-10",
+      "name": "黄泉還しの鎌",
+      "category": "weapon"
+    },
+    {
+      "id": "imperial-weapon-01",
+      "name": "試作魔導剣",
+      "category": "weapon"
+    },
+    {
+      "id": "imperial-weapon-02",
+      "name": "機関剣・壱式",
+      "category": "weapon"
+    },
+    {
+      "id": "imperial-weapon-03",
+      "name": "魔導剣・弐式",
+      "category": "weapon"
+    },
+    {
+      "id": "imperial-weapon-04",
+      "name": "紅蓮機剣",
+      "category": "weapon"
+    },
+    {
+      "id": "imperial-weapon-05",
+      "name": "蒼氷機剣",
+      "category": "weapon"
+    },
+    {
+      "id": "imperial-weapon-06",
+      "name": "雷光機剣",
+      "category": "weapon"
+    },
+    {
+      "id": "imperial-weapon-07",
+      "name": "高出力魔導剣",
+      "category": "weapon"
+    },
+    {
+      "id": "imperial-weapon-08",
+      "name": "竜機剣",
+      "category": "weapon"
+    },
+    {
+      "id": "imperial-weapon-09",
+      "name": "星導皇機剣",
+      "category": "weapon"
+    },
+    {
+      "id": "imperial-weapon-10",
+      "name": "皇帝機剣",
+      "category": "weapon"
+    },
+    {
+      "id": "linen-robe",
+      "name": "旅人のローブ",
+      "category": "armor"
+    }
+  ]
+}
