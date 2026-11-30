@@ -1,0 +1,55 @@
+name: Register scanned intake batches
+on:
+  push:
+    branches: [main]
+    paths: ['intake/**', 'tools/3d-progress/register_intake.py', '.github/workflows/register-intake.yml']
+  pull_request:
+    paths: ['intake/**', 'tools/3d-progress/register_intake.py', '.github/workflows/register-intake.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: kotama-gallery-artifact-intake
+  cancel-in-progress: false
+jobs:
+  register:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: collector, persist-credentials: false }
+      - uses: actions/checkout@v4
+        with: { ref: 3d-progress-data, fetch-depth: 0, path: registry }
+      - name: Install and run malware scanner (ClamAV)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clamav
+          sudo systemctl stop clamav-freshclam.service || true
+          sudo freshclam
+          test -s /var/lib/clamav/daily.cvd || test -s /var/lib/clamav/daily.cld
+          clamscan --recursive --infected --no-summary collector/intake | tee clamscan.log
+          clamscan --recursive --infected collector/intake | tail -12
+      - name: Unit tests
+        run: python3 -m unittest discover -s collector/tools/3d-progress -p 'test_register*.py' -v
+      - name: Register every scanned batch
+        run: |
+          set -euo pipefail
+          for b in collector/intake/*/; do
+            test -f "$b/batch.json" || continue
+            python3 collector/tools/3d-progress/register_intake.py --registry registry --batch "$b"
+          done
+      - name: Commit registry (main only)
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        working-directory: registry
+        run: |
+          set -euo pipefail
+          if [ -z "$(git status --porcelain -- index.json renders/)" ]; then echo "Nothing new."; exit 0; fi
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add index.json renders/
+          git commit -m "Register scanned intake batch (run $GITHUB_RUN_ID)"
+          for attempt in 1 2 3; do
+            if git push origin HEAD:3d-progress-data; then exit 0; fi
+            sleep $((attempt * 3)); git fetch origin 3d-progress-data; git rebase FETCH_HEAD
+          done
+          exit 1
