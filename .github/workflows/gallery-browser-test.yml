@@ -6,6 +6,11 @@ on:
       - index.html
       - .github/workflows/gallery-browser-test.yml
       - tools/3d-progress/**
+      - studio.css
+      - workspace.js
+      - illustrations.html
+      - ui-library/**
+      - tools/sync-workspace.py
   pull_request:
     branches: [main]
 permissions:
@@ -18,6 +23,8 @@ jobs:
       - run: |
           npm install --no-save --prefix /tmp/gallery-test playwright
           /tmp/gallery-test/node_modules/.bin/playwright install --with-deps chromium
+      - name: Check that shared layout assets are synchronized
+        run: python3 tools/sync-workspace.py --check
       - name: Test real data and refresh behavior
         run: |
           python3 -m http.server 8765 >/tmp/gallery-server.log 2>&1 &
@@ -198,6 +205,23 @@ jobs:
                 await mobile.screenshot({path:route.replaceAll('/','-').replace('.html','')+'-mobile.png',fullPage:false});
               }
               await mobile.close();
+              // Reproduce a browser with missing/stale externally cached workspace CSS and JS.
+              // Embedded assets must work without either separate file.
+              const cached=await browser.newPage({viewport:{width:1791,height:862}});
+              await cached.route(/\/(studio\.css|workspace\.js)(\?.*)?$/,r=>r.abort());
+              for(const route of ['index.html','illustrations.html','ui-library/index.html']){
+                await cached.goto('http://127.0.0.1:8765/'+route);
+                await cached.waitForFunction(()=>document.querySelectorAll('#grid article').length>0&&document.querySelector('#grid').classList.contains('list-mode'));
+                const layout=await cached.evaluate(()=>{
+                  const side=document.querySelector('#studioSidebar'),main=document.querySelector('main'),header=document.querySelector('.studio-header');
+                  const s=side.getBoundingClientRect(),m=main.getBoundingClientRect(),h=header.getBoundingClientRect();
+                  return {position:getComputedStyle(side).position,navDisplay:getComputedStyle(side.querySelector('nav')).display,sidebarX:s.x,sidebarY:s.y,sidebarWidth:s.width,sidebarHeight:s.height,mainX:m.x,mainY:m.y,headerY:h.y,mobileMenu:getComputedStyle(document.querySelector('#mobileNavToggle')).display,overlay:getComputedStyle(document.querySelector('#workspaceOverlay')).display,viewportHeight:innerHeight};
+                });
+                if(layout.position!=='fixed'||layout.navDisplay!=='block'||layout.sidebarX!==0||layout.sidebarY!==0||layout.sidebarWidth<230||Math.abs(layout.sidebarHeight-layout.viewportHeight)>2||layout.mainX<layout.sidebarWidth-1||layout.mainY>2||layout.headerY>70||layout.mobileMenu!=='none'||layout.overlay!=='none')throw Error('mixed-cache layout regression '+route+' '+JSON.stringify(layout));
+                await cached.screenshot({path:route.replaceAll('/','-').replace('.html','')+'-cache-proof.png',fullPage:false});
+              }
+              await cached.close();
+
               await page.goto('http://127.0.0.1:8765/illustrations.html?list=category%3A敵・ボス');
               await page.waitForFunction(()=>document.querySelectorAll('#grid article').length>0);
               if(await page.locator('#category').inputValue()!=='敵・ボス')throw Error('direct illustration list failed');
@@ -219,4 +243,5 @@ jobs:
             illustration-browser.png
             scene-layout.png
             *-mobile.png
+            *-cache-proof.png
           retention-days: 14
