@@ -2,7 +2,7 @@
 
 ブラウザRPG『コタマのぼうけん』の**制作進捗を閲覧する独立リポジトリ**です。
 
-- ギャラリー: [index.html](index.html) （GitHub Pages / raw.githack等で公開）
+- ギャラリー: [index.html](index.html) （GitHub Pagesで通常公開。設定有効化後のURL: https://koda24-cell.github.io/kotama-3d-progress/ ）
 - 画像台帳と実レンダリング: `3d-progress-data` ブランチの `index.json` と `renders/`
 - 登録ツール: `tools/3d-progress/register.py`、`backfill.py`
 - レンダリングは制作中・未承認・未マージを含め**閲覧用**。ゲーム採用承認ではありません
@@ -22,3 +22,6 @@
 ```sh
 python3 -m unittest discover -s tools/3d-progress -v
 ```
+
+## 公開設定
+Settings → Pages → Deploy from a branch → main / (root) → Save。RawGitHackは使用しない。ゲーム本体の非公開確認環境は別管理。
