@@ -3,13 +3,13 @@
   "advisory": true,
   "execution": {
     "event": "schedule",
-    "run_id": "46331030323",
+    "run_id": "46401507176",
     "run_attempt": "1",
-    "source_sha": "38c7a8ffbea176343279d51c683e87a5be87539d",
-    "evaluated_at": "2026-11-30T01:15:04.544283+00:00",
-    "registry_sha256": "ea916dfce0469554defc587e0a07ccd0b09021dad031916ecc6332f8372dad49",
-    "models": 88,
-    "views": 378,
+    "source_sha": "38c96b15e0045c28ee612c66b8bc6f7d4a1af71d",
+    "evaluated_at": "2026-11-30T10:38:08.851625+00:00",
+    "registry_sha256": "47700444d629c61ed8f07f9bf093db72ecef8f54394b084db18370e7fc913ac0",
+    "models": 152,
+    "views": 496,
     "compared_models": 0
   },
   "models": [
@@ -898,7 +898,7 @@
             "view": "angle",
             "sha256": "84847954b6a43e4c7e8dcb403729c9e417919498f9af96b00ad514e9238c2367",
             "scores": {
-              "silhouette": 0.2236,
+              "silhouette": 0.2237,
               "material": 0.4315,
               "lighting": 0.1247
             }
@@ -1241,7 +1241,7 @@
             "sha256": "d032e397f8a543ee5f268177cc7b4ac89d153b982b1e4baf97ae2b665ff13480",
             "scores": {
               "silhouette": 0.4607,
-              "material": 0.3514,
+              "material": 0.3513,
               "lighting": 0.0574
             }
           },
@@ -1824,7 +1824,7 @@
             "scores": {
               "silhouette": 0.0828,
               "material": 0.1767,
-              "lighting": 0.0818
+              "lighting": 0.0819
             }
           },
           {
@@ -2779,7 +2779,7 @@
             "view": "front",
             "sha256": "22f1e9a398c0f9f36c277bb2bb1f9f6eb1018456d430fff378ba5892e0589390",
             "scores": {
-              "silhouette": 0.2019,
+              "silhouette": 0.202,
               "material": 0.4546,
               "lighting": 0.243
             }
@@ -2816,7 +2816,7 @@
             "sha256": "eda3817502939f30d16a5cbe135b37d687c7ef3a2abfb2754f7d241cbebbd4c0",
             "scores": {
               "silhouette": 0.1992,
-              "material": 0.2512,
+              "material": 0.2511,
               "lighting": 0.1232
             }
           },
@@ -4325,7 +4325,7 @@
             "sha256": "3c56bcfc57d703e3a2a723dc4cb1560dbfaaad7c2ea79cfa0bf6bcbb70a9c99b",
             "scores": {
               "silhouette": 0.3019,
-              "material": 0.3245,
+              "material": 0.3244,
               "lighting": 0.1132
             }
           },
@@ -4466,6 +4466,1969 @@
           }
         ],
         "missing": []
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-wall-base-a",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "85874948d495e2fe7a3c6b52ae2e54d3b141031f69e219efbe7292267fc43614",
+            "scores": {
+              "silhouette": 0.2601,
+              "material": 0.4353,
+              "lighting": 0.1068
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "f52cb6c9d720ddf531e7f234da243ebb7cb52828771902087ee1385dc3920131",
+            "scores": {
+              "silhouette": 0.1473,
+              "material": 0.5769,
+              "lighting": 0.087
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-wall-base-b",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "1a58a982e31e7dc2370d805b5e5c6575557cfb57f016c6b173c21a9f6498bdf1",
+            "scores": {
+              "silhouette": 0.1724,
+              "material": 0.7773,
+              "lighting": 0.06
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "2f55acd09dd46b2d3ff3ced0dcab48337b0bdc3fee29d6b9efcca2711fa4051d",
+            "scores": {
+              "silhouette": 0.1536,
+              "material": 0.8625,
+              "lighting": 0.0615
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-wall-base-c",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "ee4be95459ff70aab3a1ed804cde36cda3e2529e7916227330326cdc9da221a9",
+            "scores": {
+              "silhouette": 0.0685,
+              "material": 0.6248,
+              "lighting": 0.0714
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "e864e5bfc295f7d60338c1b41b1239fb90d45baa6a8599943503972d2758d114",
+            "scores": {
+              "silhouette": 0.1253,
+              "material": 0.7253,
+              "lighting": 0.0607
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-wall-base-d",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "8e7678c0c80609f83075e88e87c6a8347c8342810352a3453724f3a614468614",
+            "scores": {
+              "silhouette": 0.1922,
+              "material": 0.6369,
+              "lighting": 0.0734
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "7ea4cb68b007e9ccfc09afdd82bcb2e838487df7dc686b29fb4b802750de76a8",
+            "scores": {
+              "silhouette": 0.1797,
+              "material": 0.795,
+              "lighting": 0.1077
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-wall-base-e",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "8bcfbcd118196cd7841cf07cbe9b9277dc7b3a898ed7290f0348f7358b732fb5",
+            "scores": {
+              "silhouette": 0.2739,
+              "material": 0.4826,
+              "lighting": 0.0773
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "fbab5954119c20432a9f34ead6d14f66e63923fccbb3a2a260b0f0cb541253b4",
+            "scores": {
+              "silhouette": 0.1485,
+              "material": 0.7178,
+              "lighting": 0.104
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-wall-base-f",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "7b7f9bda8bacad7c7a87b666392424ba27949dcb3d51116047ae88788add1eed",
+            "scores": {
+              "silhouette": 0.2808,
+              "material": 0.3938,
+              "lighting": 0.0738
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "5e40cf5cb708ccf113f79d81b970a51ded4ab990147f7c477ac42dc8616422f9",
+            "scores": {
+              "silhouette": 0.1934,
+              "material": 0.7479,
+              "lighting": 0.1384
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-wall-far",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "249afc89bbf8393d5e576291a06026cb1fb2341c6489796f22bed57c9f9cd41c",
+            "scores": {
+              "silhouette": 0.2681,
+              "material": 0.4613,
+              "lighting": 0.0613
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "85279e13e4f3be057d27e67c0e5d5d635414c89a7221662533eb6e1017a400e9",
+            "scores": {
+              "silhouette": 0.2331,
+              "material": 0.5075,
+              "lighting": 0.057
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-wall-upper-a",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "6d6c62869ddbc8f4c22da64fe7c1d2a9f9a32c52f1686ed1943c7c7df04169d6",
+            "scores": {
+              "silhouette": 0.2235,
+              "material": 0.6208,
+              "lighting": 0.0746
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "fc948f0e86db8e07bb3c482efbfc584058688c21323ab48d9b04d67ffc34a161",
+            "scores": {
+              "silhouette": 0.2129,
+              "material": 0.6663,
+              "lighting": 0.0628
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-wall-upper-b",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "4ea0ba85cf12ab7dff7b09fa774d85c6c0b2d9701338145e29dae83188643bff",
+            "scores": {
+              "silhouette": 0.218,
+              "material": 0.7919,
+              "lighting": 0.0621
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "75ede9adc0b79e75cbb1e94fd6c122b0222ddd1510f50aa4fb6a2e770523ddc3",
+            "scores": {
+              "silhouette": 0.1735,
+              "material": 0.7797,
+              "lighting": 0.0669
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-wall-upper-c",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "25733c1d566cbf19bc95a98470b340eeca6ebec1fbd4a724988de03b1f33d90d",
+            "scores": {
+              "silhouette": 0.168,
+              "material": 0.7483,
+              "lighting": 0.0545
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "65857fec2cfdc1fceb28b953c0e8cd4d384e9da8dfd58f5e91224b85beb236bd",
+            "scores": {
+              "silhouette": 0.1097,
+              "material": 0.7739,
+              "lighting": 0.0366
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-wall-upper-d",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "fa749a8b0ac9e1e87b65aac22b02c627475ca46d5047898e64e528259378f6c2",
+            "scores": {
+              "silhouette": 0.2749,
+              "material": 0.4897,
+              "lighting": 0.0851
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "da69d6acf336da681cd4c0564d8cdbebda632ba0ee370c49a77cb9c649bf9307",
+            "scores": {
+              "silhouette": 0.1622,
+              "material": 0.6004,
+              "lighting": 0.0496
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-upper-far-a",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "bd7442e042cb4f2667275f840729acabfffd498e5c7be57ce348e4e4250c6b61",
+            "scores": {
+              "silhouette": 0.2843,
+              "material": 0.4531,
+              "lighting": 0.0584
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "c66262bcd810102dc84f5afc3afc5be188054542decdf5a06c1ddc2b479ec306",
+            "scores": {
+              "silhouette": 0.2432,
+              "material": 0.483,
+              "lighting": 0.052
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-upper-far-b",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "bcd100fecfeffb9d037fa49afa04f7f324b7c50b5247524f5f9fbcbfdcc6656d",
+            "scores": {
+              "silhouette": 0.3993,
+              "material": 0.4234,
+              "lighting": 0.053
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "3d1fed648d4824aa32f059cab4529192f21041b17ca862898849b57e6970ee69",
+            "scores": {
+              "silhouette": 0.2149,
+              "material": 0.4276,
+              "lighting": 0.0522
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-crown-a",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "19c554c776624306d6f5d97aa1acaead1b4315d30b0d4baac2d33baabe739cea",
+            "scores": {
+              "silhouette": 0.2241,
+              "material": 0.5449,
+              "lighting": 0.1546
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "17b8d6fe8b662827c3c3746f5997cd5f0a3920cf6ea50fe11bcebba0cd4b46fe",
+            "scores": {
+              "silhouette": 0.1611,
+              "material": 0.5113,
+              "lighting": 0.1841
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-crown-b",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "67fc1a204fc6b546322edf5e7daed9fec06bccd5456faf71212573a7129b0f03",
+            "scores": {
+              "silhouette": 0.3752,
+              "material": 0.6318,
+              "lighting": 0.1413
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "0b21a17fd08ef6ea4465f0e3a593c32bc1934d3131757f1f627369c0238b949f",
+            "scores": {
+              "silhouette": 0.1294,
+              "material": 0.4015,
+              "lighting": 0.1198
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-crown-c",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "81b0855ff357cd49501044cb90a12e97bbefa0d977a0501aa1d38fb16d783058",
+            "scores": {
+              "silhouette": 0.2156,
+              "material": 0.5068,
+              "lighting": 0.0768
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "0902f983767606faaa8938df5564502f7b92ce231404c5e0f348e1305c9895ac",
+            "scores": {
+              "silhouette": 0.0957,
+              "material": 0.3988,
+              "lighting": 0.1008
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-crown-far",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "5ca96da27ff8e5c9f867c880003f7b9c44de891723f54985a1541546156fea16",
+            "scores": {
+              "silhouette": 0.1772,
+              "material": 0.5287,
+              "lighting": 0.1195
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "e841217c0286612f2aa1cda9263153a5bd12cb9c6c4e44f788cad8d7b2b986f1",
+            "scores": {
+              "silhouette": 0.1224,
+              "material": 0.6191,
+              "lighting": 0.1354
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-pier-8",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "0f35d9e28693161a21c5cd333362837e210eb6d3e78489bfdbef7ca532cdb074",
+            "scores": {
+              "silhouette": 0.1513,
+              "material": 0.2163,
+              "lighting": 0.1701
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "d3e96cb89218b73e2020e85ad1b540acd8fb16e31f365fdd049f693c64c5166d",
+            "scores": {
+              "silhouette": 0.2759,
+              "material": 0.2434,
+              "lighting": 0.1248
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-pier-far",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "56aafbc18c881192ba47eff04df5998a98a41af104b2b1ee26c4887ebac47c34",
+            "scores": {
+              "silhouette": 0.3185,
+              "material": 0.3534,
+              "lighting": 0.0993
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "671d0aad0610f15750b23095a7ea92d7cedafc6130ec9879ff3a9116b8af8484",
+            "scores": {
+              "silhouette": 0.1704,
+              "material": 0.2918,
+              "lighting": 0.0584
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-floor-a",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "462eee53c046e9baa747bd921a046c4e10f7278e5070274926cad6fc33cfbd89",
+            "scores": {
+              "silhouette": 0.134,
+              "material": 0.5608,
+              "lighting": 0.0809
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "6c3f1554beeb515dcd1849612d2eda61bead21dfdaf1537f6731058bc847aa28",
+            "scores": {
+              "silhouette": 0.0525,
+              "material": 0.3509,
+              "lighting": 0.1031
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-floor-b",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "7783c1ea2b705cab22c7ee6b9e2ab90cfed68970dbbb88d996b7abb96dfa49b7",
+            "scores": {
+              "silhouette": 0.1588,
+              "material": 0.554,
+              "lighting": 0.0703
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "37693e83c498169334d9bd8a81f614f626bf679f743701dfa7c494955d7e828c",
+            "scores": {
+              "silhouette": 0.0526,
+              "material": 0.4035,
+              "lighting": 0.1188
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-floor-c",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "4efe8458ab4ac3783d8fd6433cd5b72abab423aa5542a3cdbb42cfee348602a2",
+            "scores": {
+              "silhouette": 0.0984,
+              "material": 0.5237,
+              "lighting": 0.0838
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "18955303eace10e185b98ae1e8408384f8b259fe43ef74423bd688b2e31e771f",
+            "scores": {
+              "silhouette": 0.0311,
+              "material": 0.356,
+              "lighting": 0.096
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-floor-edge",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "e40478e497543dec0d3550ab07537b2928e74453abca15d6348c36095f02d4ed",
+            "scores": {
+              "silhouette": 0.2106,
+              "material": 0.6693,
+              "lighting": 0.144
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "2a92100ffaae485742cab5800df44ffc66a6b13d57bdc47fba8f87c409157e8f",
+            "scores": {
+              "silhouette": 0.1051,
+              "material": 0.6335,
+              "lighting": 0.0797
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-balustrade-a",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "50e8b698b71c039af7bbf2114e62ffdc96810580f60c13026f11a250b197d9dd",
+            "scores": {
+              "silhouette": 0.1139,
+              "material": 0.7228,
+              "lighting": 0.1428
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "75346b3cbf419c23ccb3360c2d0d08d9e7354946408351b668f62b634f167409",
+            "scores": {
+              "silhouette": 0.0584,
+              "material": 0.6612,
+              "lighting": 0.1491
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-balustrade-b",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "93330f91c8b25f4630f26c6f1777893e98540ddb228ab37e53f195bad00b85ff",
+            "scores": {
+              "silhouette": 0.1982,
+              "material": 0.4645,
+              "lighting": 0.0993
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "5f008bdd3257d8f57d4fb934291ad712fc124d945575a78ea05f8a98e97e329d",
+            "scores": {
+              "silhouette": 0.0795,
+              "material": 0.454,
+              "lighting": 0.1244
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-curb-a",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "d57ba4f9d681c0d955fcf57dcf1d65b57a90e00d2205d0b1fa876da02df0ce2e",
+            "scores": {
+              "silhouette": 0.1924,
+              "material": 0.7583,
+              "lighting": 0.1123
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "ebc44e50d5073713e541cbb4317d268aaa12539ac2fcf2a305680dc638c4533d",
+            "scores": {
+              "silhouette": 0.1158,
+              "material": 0.4151,
+              "lighting": 0.1064
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-curb-b",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "e4584ae5770b1777fb543f77b749b64c8511d3ca00cbd8c11db08ca4b6f4b780",
+            "scores": {
+              "silhouette": 0.1355,
+              "material": 0.6805,
+              "lighting": 0.0812
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "7150b3c2c6831d5eecdc20313d6911518f8285b65b38d47abfc7817fa98dc7a2",
+            "scores": {
+              "silhouette": 0.074,
+              "material": 0.4371,
+              "lighting": 0.1166
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-stair-r100",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "4c0bac13f971b3e6eb84eab08c7a9c33373aaeefffd7944a9e23c310a62514cb",
+            "scores": {
+              "silhouette": 0.0815,
+              "material": 0.6371,
+              "lighting": 0.1508
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "6d9ee41f46766817ddf38e80bdfe09dc0407759f5afd5cbcddfca2b98dc2ab12",
+            "scores": {
+              "silhouette": 0.0322,
+              "material": 0.6927,
+              "lighting": 0.1675
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-stair-r133",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "c39fd6b14a9dd7d9552da1878f19ed6e7d17d190ebf220bb57ae0eda1b856454",
+            "scores": {
+              "silhouette": 0.1197,
+              "material": 0.6142,
+              "lighting": 0.1348
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "3569b152ef83e02e888e4a2d4a6886d22f0db71cf44989058dca74683285e57e",
+            "scores": {
+              "silhouette": 0.0308,
+              "material": 0.7052,
+              "lighting": 0.1655
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-stair-r200",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "08e836ba2dd397c71bc96833cf0e7f3f0ce60deb120e8f8e8ba04cc16f56983c",
+            "scores": {
+              "silhouette": 0.1265,
+              "material": 0.5226,
+              "lighting": 0.1532
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "d0744332d81e4073b7055bed29399fa20f8075d38e8890a1f87816a88ae21fae",
+            "scores": {
+              "silhouette": 0.0348,
+              "material": 0.7457,
+              "lighting": 0.2671
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-stairfar-r100",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "492395565af4d527f942f521f3db24496213c3c4ccd6930dd6592f12d160a412",
+            "scores": {
+              "silhouette": 0.097,
+              "material": 0.3359,
+              "lighting": 0.2
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "0379ebdcdc1ee8f427c0374eb90bcfd57d67ca68f745715661121918b505ab6c",
+            "scores": {
+              "silhouette": 0.0328,
+              "material": 0.4755,
+              "lighting": 0.216
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-stairfar-r133",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "ece446a573266f2158e5edc7d980ecba0c8c46822e47fb605aea4aec1d4db6d9",
+            "scores": {
+              "silhouette": 0.0769,
+              "material": 0.3292,
+              "lighting": 0.2266
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "7bd8a0d4d23e8ab0dfdf1dc3bb911326ed2130d31d193c26baf653ed4de3d5b1",
+            "scores": {
+              "silhouette": 0.0291,
+              "material": 0.5287,
+              "lighting": 0.2454
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-stairfar-r200",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "890cebc2d7a1dd5b3a6a0108272876077ca24d2cb09d96c76b6e6c1678f4cb3d",
+            "scores": {
+              "silhouette": 0.1359,
+              "material": 0.2639,
+              "lighting": 0.1959
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "588f385f56d54dbca061e0691a2f84977e05405f2b24f04a79defb19a5330e1b",
+            "scores": {
+              "silhouette": 0.0318,
+              "material": 0.3489,
+              "lighting": 0.1962
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-retaining",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "66aeda681745018559f8c9eba26660acb59ce32b3f952e8b058b164222c4dfe8",
+            "scores": {
+              "silhouette": 0.3726,
+              "material": 0.3741,
+              "lighting": 0.0337
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "f92c73354c7deca5de6e6035a2f569927bedc15da1dc862ba79cbb28824c3767",
+            "scores": {
+              "silhouette": 0.4224,
+              "material": 0.3548,
+              "lighting": 0.0672
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-retaining-far",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "c17c0cd8250b5f52a5127a9d3489749ec91ea6f94423e62f765a2492b8d44c7b",
+            "scores": {
+              "silhouette": 0.3277,
+              "material": 0.288,
+              "lighting": 0.0379
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "fd4064e68636d3c2fa7633e80fb148823cab6a48262fff035507f4c6d941d925",
+            "scores": {
+              "silhouette": 0.4157,
+              "material": 0.3609,
+              "lighting": 0.0528
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-landmark-bell-tower",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "133b46133a51a0d010207e3813c4e0c0dd3ede56a4ce6e894852efbfb0efe1c3",
+            "scores": {
+              "silhouette": 0.1773,
+              "material": 0.7776,
+              "lighting": 0.0943
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "19586d2d41bf7fc169930fa7e934fdf95c0e75d7c9053fe929ac28d5804a99f9",
+            "scores": {
+              "silhouette": 0.1587,
+              "material": 0.6758,
+              "lighting": 0.0619
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-landmark-aqueduct-bay",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "f4ea19cbf1328775070282054b19b4d722cae69ddc353e5ee5e20115b810eddc",
+            "scores": {
+              "silhouette": 0.4447,
+              "material": 0.2457,
+              "lighting": 0.0321
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "d78152fc35eb1c40f63e1f95d188a44d6d4096fdc3a9a2bdc94c6df6a8558d9c",
+            "scores": {
+              "silhouette": 0.4093,
+              "material": 0.3025,
+              "lighting": 0.0467
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-cap-dome",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "97be4d09e2f931ec2653541b6ad6c2a9db5869036f4b1c9106fb50ffb20d714a",
+            "scores": {
+              "silhouette": 0.3641,
+              "material": 0.7997,
+              "lighting": 0.1384
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "49d9ad08e3c6760e3788a1895c1a001e0a7416b56b8c0ccacf22c282d310d684",
+            "scores": {
+              "silhouette": 0.1763,
+              "material": 0.6869,
+              "lighting": 0.0811
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-cap-spire",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "dadf7e2374a647a51ed5f8dad962e6f4c37d40452a79f47a353eaec03e0d2554",
+            "scores": {
+              "silhouette": 0.2816,
+              "material": 0.4543,
+              "lighting": 0.0644
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "5edc3967f3a75a9f42e18ca0cd16230ee9f68b46449d5b4c578c4592b555a1b9",
+            "scores": {
+              "silhouette": 0.108,
+              "material": 0.5059,
+              "lighting": 0.0464
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-far-tower-0",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "23925f6ea472db48eb36a9a8bf6fc46279efccbbe4a10f8e3c3579bb6bda12b5",
+            "scores": {
+              "silhouette": 0.2621,
+              "material": 0.4306,
+              "lighting": 0.1213
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "02092b6badf5247ea8190779d51d75863b91caf6bf7a53095f6ccda3edda1e2f",
+            "scores": {
+              "silhouette": 0.3081,
+              "material": 0.4325,
+              "lighting": 0.0817
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-far-tower-1",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "25852a868327575398aa04ba229148d593a0d897cdbc9effb884dd7a608626a5",
+            "scores": {
+              "silhouette": 0.3362,
+              "material": 0.4958,
+              "lighting": 0.1093
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "32172f29bbfe167afd8401822449bc5f9ad83cf5b279bc7692fb2e81ec08eed7",
+            "scores": {
+              "silhouette": 0.3198,
+              "material": 0.5381,
+              "lighting": 0.0827
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-far-tower-2",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "55444437c31b17c98e7ad8c80e79fa1a50203f97bac4b4cdf17abaf3f2f37a91",
+            "scores": {
+              "silhouette": 0.2054,
+              "material": 0.4262,
+              "lighting": 0.1496
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "584222ce9a90c2274c14a4029d8e171767202715fbba6f6be9a9ccbc2793c238",
+            "scores": {
+              "silhouette": 0.2985,
+              "material": 0.3591,
+              "lighting": 0.106
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-far-tower-3",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "4df887a7dc85059486ec022a11c8580b846ec80d99687f06d4ac6a88f758a080",
+            "scores": {
+              "silhouette": 0.2729,
+              "material": 0.5167,
+              "lighting": 0.1139
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "e1a92108a8fe488f2531d09b75500105614273a13aa183f3c6609f4a966cdc57",
+            "scores": {
+              "silhouette": 0.3435,
+              "material": 0.5036,
+              "lighting": 0.0613
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-far-tower-4",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "05a78de08f6bcc742327ce94ee0f82e7a347365476edcaaf47b9d21a81ef8b66",
+            "scores": {
+              "silhouette": 0.4492,
+              "material": 0.5047,
+              "lighting": 0.1102
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "10ad316b82072e10331ace731c2af870b6315bff83ef05e259ee8aed54d6fdbc",
+            "scores": {
+              "silhouette": 0.3634,
+              "material": 0.58,
+              "lighting": 0.1139
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-far-tower-5",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "cc7c0f9adee4aa0d9c0979502f2a284dc8e5fc838dc137917ce666de384d84f4",
+            "scores": {
+              "silhouette": 0.224,
+              "material": 0.5456,
+              "lighting": 0.161
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "f2551c7a6875ee4e4eaa3e3e7b62c1e8176c961150ae56eea3ceef22a4e3ad9d",
+            "scores": {
+              "silhouette": 0.3024,
+              "material": 0.3893,
+              "lighting": 0.1028
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-tech-weapon-ring",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "afcdf2165e086175c54cd0c3d4df92068a7fd6516abe9fffb2a411e9b7e894b8",
+            "scores": {
+              "silhouette": 0.1076,
+              "material": 0.4505,
+              "lighting": 0.0782
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "f9886250445ca40c2078af8747266bc643bdf9d4028764b7df5dda3f1cbde4f8",
+            "scores": {
+              "silhouette": 0.0758,
+              "material": 0.4414,
+              "lighting": 0.0915
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-tech-control-pillar",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "8ffebb6801fc6121307a039f85f04507dfc323ae3f7a18f359fcb643454bf613",
+            "scores": {
+              "silhouette": 0.1714,
+              "material": 0.5761,
+              "lighting": 0.081
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "97ec22bb7b7e9d68610bb422c09dd4ea3e3a574250257572fb65a11819216097",
+            "scores": {
+              "silhouette": 0.1364,
+              "material": 0.6399,
+              "lighting": 0.0568
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-tech-conduit",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "373938ab458070143e32e054a2a876677300118e758d927e0c6a759bcdbab26e",
+            "scores": {
+              "silhouette": 0.3999,
+              "material": 0.6875,
+              "lighting": 0.2039
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "ebf045342f91107505fc8177772cc7855e6f12a4a8d46b9b2ad77ba863ae9f2b",
+            "scores": {
+              "silhouette": 0.5136,
+              "material": 0.7731,
+              "lighting": 0.2183
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-tech-resonator-bell",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "56fa8e84ce73fa3150d6dbc22e83ccc61821db92e2704b501115e16aa2e5f1f3",
+            "scores": {
+              "silhouette": 0.1165,
+              "material": 0.7883,
+              "lighting": 0.1924
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "72266e9e8bd61f093d5daf6382da6ebd32f307937668f62290d51649f34ead34",
+            "scores": {
+              "silhouette": 0.0748,
+              "material": 0.8147,
+              "lighting": 0.084
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-nat-rubble-small",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "33452fdc4be2fcff9d727152d856986a531c31fe5c46de40284b55225e4a65c5",
+            "scores": {
+              "silhouette": 0.1226,
+              "material": 0.497,
+              "lighting": 0.0597
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "952a5b7db6fa6b439a027a61731ed3e7196ec23c69ccd497a835892932e5ad69",
+            "scores": {
+              "silhouette": 0.0364,
+              "material": 0.6249,
+              "lighting": 0.0777
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-nat-rubble-large",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "c48d19908d256b41daca8fe3c5079de9175e18e2d75b77c574c1d48766bd3e87",
+            "scores": {
+              "silhouette": 0.2951,
+              "material": 0.5707,
+              "lighting": 0.0681
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "f43a4f18ca437b11fb87e1dc2ec1108e4ee16bea35ddf4928758ba8fa6adc9ef",
+            "scores": {
+              "silhouette": 0.0938,
+              "material": 0.4829,
+              "lighting": 0.0704
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-nat-ivy-hang",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "7b676ada6cd98a5b0c246a20c7703b423db9069a3cc56ae51e06cc93721b291d",
+            "scores": {
+              "silhouette": 0.1626,
+              "material": 0.3906,
+              "lighting": 0.212
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "564c3d9c44c385c52358b1c5af865c3e0cb01039b3d3c09d8954db7520edd68c",
+            "scores": {
+              "silhouette": 0.1125,
+              "material": 0.3675,
+              "lighting": 0.2254
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-nat-ivy-patch",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "44f220fec209dddb6c3326bcab8e7e56e759c46d0861574226241b6160641427",
+            "scores": {
+              "silhouette": 0.1754,
+              "material": 0.5107,
+              "lighting": 0.2403
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "785dcdd144c864f50a1639865e351250467e6f7da5c84909a032598cccf07ce7",
+            "scores": {
+              "silhouette": 0.0728,
+              "material": 0.3631,
+              "lighting": 0.2076
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-nat-grass-tuft",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "2d64a6ce79660f52612b1e290cc73535044d3ac9d619ccc49ad8802db6d65a1b",
+            "scores": {
+              "silhouette": 0.1835,
+              "material": 0.5356,
+              "lighting": 0.2461
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "6b7c305979160ec19f4a1b4d13836466b5e94c12612e24b3f0ca247609aa88da",
+            "scores": {
+              "silhouette": 0.0758,
+              "material": 0.4169,
+              "lighting": 0.3456
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-nat-grass-strip",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "96e5d59a7dfd371652f847b672f3b98829773ae8fece0d21e6c72b06164e303c",
+            "scores": {
+              "silhouette": 0.1889,
+              "material": 0.59,
+              "lighting": 0.2607
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "f601e8f390241b3f5d39e3643afae2ec90d255d76bcf7e858155bcf19b819b62",
+            "scores": {
+              "silhouette": 0.0417,
+              "material": 0.3512,
+              "lighting": 0.2424
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-nat-fern-cluster",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "37304ffb514ab6150dbf29c9e6d5d762bb6094a89b8e69f20c75ad1e9ab1eeaa",
+            "scores": {
+              "silhouette": 0.1717,
+              "material": 0.5973,
+              "lighting": 0.3609
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "2b3db80a36b443cd2688604993d5013fb78ea623636bfba4b2d187b1992c1f65",
+            "scores": {
+              "silhouette": 0.0525,
+              "material": 0.6374,
+              "lighting": 0.4474
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-nat-white-flowers",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "995aa5051dd338731dc13a7d87b56a40deaa0f95d7daee0f2ccc38f2295f1b10",
+            "scores": {
+              "silhouette": 0.1489,
+              "material": 0.6656,
+              "lighting": 0.3294
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "fe4b5478c6fefed7218b2d1314be3478e13e796f9353dbb72a076cba7949671b",
+            "scores": {
+              "silhouette": 0.0257,
+              "material": 0.466,
+              "lighting": 0.5177
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-nat-roots",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "dcbaca62b773c348396ac032c5ff60d1f9434db4d673b25ebf2dc6d1135ee4f4",
+            "scores": {
+              "silhouette": 0.0695,
+              "material": 0.6945,
+              "lighting": 0.307
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "59f391f659101d814967c551ef7bf32d928c4164cbd4107a63004832f14f424c",
+            "scores": {
+              "silhouette": 0.0318,
+              "material": 0.7594,
+              "lighting": 0.2226
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-nat-moss-mound",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [
+          {
+            "view": "front",
+            "sha256": "1fb13a3c33fb4c2d227a07b89bbdd1fe74d0f614222e53f707324135804c29e5",
+            "scores": {
+              "silhouette": 0.0645,
+              "material": 0.4544,
+              "lighting": 0.1977
+            }
+          },
+          {
+            "view": "angle",
+            "sha256": "f97a52839847e952054abbe5f6485147928658c115a8f57021eb436631e632d5",
+            "scores": {
+              "silhouette": 0.0486,
+              "material": 0.5046,
+              "lighting": 0.1963
+            }
+          }
+        ],
+        "missing": [
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-floor-7f",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [],
+        "missing": [
+          "angle",
+          "front",
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-floor-8f",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [],
+        "missing": [
+          "angle",
+          "front",
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-floor-9f",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [],
+        "missing": [
+          "angle",
+          "front",
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-floor-ingame",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [],
+        "missing": [
+          "angle",
+          "front",
+          "side"
+        ]
+      },
+      "previous_version": null,
+      "previous": null,
+      "comparison": []
+    },
+    {
+      "id": "f3-ruins-v4-floor-hud",
+      "version": "V4 Claude 2026-11-30",
+      "current": {
+        "views": [],
+        "missing": [
+          "angle",
+          "front",
+          "side"
+        ]
       },
       "previous_version": null,
       "previous": null,
