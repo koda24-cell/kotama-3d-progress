@@ -31,7 +31,18 @@ jobs:
               await page.waitForFunction(()=>document.querySelectorAll('article').length>=14);
               if(!await page.locator('#modelPanel').isVisible()||await page.locator('#sceneReviews').isVisible())throw Error('default model panel visibility');
               if(await page.locator('.studio-stat').count()!==5)throw Error('model summary layout missing');
-              await page.locator('#scenesTab').click();
+              if(!await page.locator('#grid.list-mode').count())throw Error('default list mode missing');
+              const side=await page.locator('#studioSidebar').boundingBox(), main=await page.locator('main').boundingBox();
+              if(!side||!main||side.x!==0||side.width<230||main.x<side.width-1)throw Error('left sidebar geometry');
+              await page.locator('a[data-workspace="3d"][data-key="floor:第3層"]').click();
+              if(await page.locator('#floor').inputValue()!=='第3層')throw Error('floor sidebar failed');
+              if(await page.locator('#workspaceSelection').textContent()!=='第3層 遺跡都市')throw Error('floor list title missing');
+              await page.locator('a[data-workspace="3d"][data-key="all"]').click();
+              await page.locator('button[data-view="gallery"]').click();
+              if(!await page.locator('#grid.gallery-mode').count())throw Error('gallery switch failed');
+              await page.locator('button[data-view="list"]').click();
+
+              await page.locator('a[data-workspace="3d"][data-key="scenes"]').click();
               if(await page.locator('#modelPanel').isVisible()||!await page.locator('#sceneReviews').isVisible())throw Error('scene tab visibility');
 
               const scenes=page.locator('#sceneReviews .scene-grid img:not([data-city-v2]):not([data-city-v3])');
@@ -121,6 +132,7 @@ jobs:
               await page.getByRole('heading',{name:'Browser test',exact:true}).waitFor({state:'detached'});
               await page.getByRole('heading',{name:'Compare test',exact:true}).waitFor({state:'detached'});
               await page.screenshot({path:'gallery-browser.png',fullPage:false});
+              await page.locator('.nav-section').filter({has:page.locator('a[data-workspace="ill"][data-key="all"]')}).locator('summary').click();
               await page.getByRole('link',{name:'イラスト制作管理 →'}).click();
               await page.waitForURL('**/illustrations.html');
               await page.waitForFunction(()=>document.querySelectorAll('#grid article').length>=40);
@@ -141,7 +153,7 @@ jobs:
               if(await page.locator('article[data-id="enemy-unidentified-2"]').count()!==1)throw Error('assignment search failed');
               await page.locator('#search').fill('');
 
-              await page.locator('#category').selectOption('キャラクター');
+              await page.locator('a[data-workspace="ill"][data-key="category:キャラクター"]').click();
               const characterCount=catalog.items.filter(r=>r.category==='キャラクター').length;
               if(await page.locator('#grid article').count()!==characterCount)throw Error('illustration category filter failed');
               await page.locator('#search').fill('コタマ');
@@ -170,17 +182,30 @@ jobs:
               await page.locator('#refresh').click();
               await page.waitForFunction(n=>document.querySelectorAll('#grid article').length===n,catalog.items.length);
               await page.screenshot({path:'illustration-browser.png',fullPage:false});
+              await page.locator('.nav-section').filter({has:page.locator('a[data-workspace="3d"][data-key="all"]')}).locator('summary').click();
               await page.getByRole('link',{name:'← 3D制作進捗へ'}).click();
               await page.waitForURL('**/index.html');
               const mobile=await browser.newPage({viewport:{width:390,height:844},isMobile:true,deviceScaleFactor:1,hasTouch:true});
               for(const route of ['index.html','illustrations.html','ui-library/index.html']){
                 await mobile.goto('http://127.0.0.1:8765/'+route);
                 await mobile.waitForFunction(()=>document.querySelectorAll('#grid article').length>0);
+                await mobile.locator('#mobileNavToggle').click();
+                if(!await mobile.locator('body.nav-open').count())throw Error('mobile menu did not open '+route);
                 if(!await mobile.locator('.studio-nav').isVisible())throw Error('mobile navigation missing '+route);
+                await mobile.keyboard.press('Escape');
+                if(await mobile.locator('body.nav-open').count())throw Error('mobile menu did not close '+route);
                 if(await mobile.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1))throw Error('mobile horizontal overflow '+route);
                 await mobile.screenshot({path:route.replaceAll('/','-').replace('.html','')+'-mobile.png',fullPage:false});
               }
               await mobile.close();
+              await page.goto('http://127.0.0.1:8765/illustrations.html?list=category%3A敵・ボス');
+              await page.waitForFunction(()=>document.querySelectorAll('#grid article').length>0);
+              if(await page.locator('#category').inputValue()!=='敵・ボス')throw Error('direct illustration list failed');
+              if(await page.locator('#grid article').count()!==catalog.items.filter(r=>r.category==='敵・ボス').length)throw Error('direct list count mismatch');
+              await page.goto('http://127.0.0.1:8765/ui-library/index.html?list=category%3Agauges');
+              await page.waitForFunction(()=>document.querySelectorAll('#grid article').length>0&&document.querySelector('#category').value==='gauges');
+              if(await page.locator('#workspaceSelection').textContent()!=='ゲージ')throw Error('UI list title missing');
+
 
 
             }finally{await browser.close()}
