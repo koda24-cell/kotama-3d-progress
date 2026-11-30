@@ -257,6 +257,20 @@ jobs:
               if(await storyMobile.locator('body.nav-open').count())throw Error('story mobile sidebar not closed');
               if(!await storyMobile.locator('.story-entry[data-id="f1"]').count())throw Error('story mobile event list');
               await storyMobile.close();
+              await page.goto('http://127.0.0.1:8765/story.html?list=category%3Apending');
+              await page.waitForFunction(()=>document.querySelectorAll('.story-entry.task').length===13);
+              if(await page.locator('.story-entry.task summary .task-priority').count()!==13)throw Error('decision priority labels missing');
+              await page.locator('.story-entry[data-id="motivation"] summary').click();
+              if(!await page.locator('.story-entry[data-id="motivation"] .task-next').isVisible())throw Error('decision next deliverable missing');
+              await page.locator('a[data-workspace="story"][data-key="category:gaps"]').click();
+              if(await page.locator('.story-entry.task').count()!==6)throw Error('implementation gap count');
+              await page.locator('#priority').selectOption('最優先');
+              if(await page.locator('.story-entry.task').count()!==1)throw Error('priority filter mismatch');
+              await page.locator('#priority').selectOption('');
+              await page.locator('a[data-workspace="story"][data-key="all"]').click();
+              if(await page.locator('.story-entry').count()!==26)throw Error('full story records missing');
+              await page.screenshot({path:'story-gap-browser.png',fullPage:false});
+
 
 
 
@@ -274,4 +288,5 @@ jobs:
             *-mobile.png
             *-cache-proof.png
             story-browser.png
+            story-gap-browser.png
           retention-days: 14
