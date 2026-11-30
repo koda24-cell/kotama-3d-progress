@@ -1,0 +1,1207 @@
+{
+ "floor": "第3層 遺跡都市",
+ "version": "V4 Claude 2026-11-30",
+ "status": "承認待ち",
+ "approval_state": "NOT_APPROVED",
+ "publication_cleared": true,
+ "producer": "Claude",
+ "preview": "https://claude.ai/artifact/RprMLaJddRWEh1zyvBCVwf (owner-only)",
+ "items": [
+  {
+   "id": "f3-ruins-v4-wall-base-a",
+   "name": "石積み壁（健全）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-wall-base-b",
+   "name": "石積み壁（尖頭窓）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-wall-base-c",
+   "name": "石積み壁（欠損）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-wall-base-d",
+   "name": "石積み壁（店先アーチ）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-wall-base-e",
+   "name": "古代技術の壁（回路・稼働）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-wall-base-f",
+   "name": "古代技術の壁（停止）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-wall-far",
+   "name": "遠景用の壁（LOD）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-wall-upper-a",
+   "name": "上階ファサード（無地）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-wall-upper-b",
+   "name": "上階ファサード（双尖頭窓）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-wall-upper-c",
+   "name": "上階ファサード（崩落穴）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-wall-upper-d",
+   "name": "上階ファサード（共鳴円盤）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-upper-far-a",
+   "name": "遠景用の上階（LOD）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-upper-far-b",
+   "name": "遠景用の上階・窓（LOD）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-crown-a",
+   "name": "壁頂部（持送り・笠石）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-crown-b",
+   "name": "壁頂部（崩れた胸壁）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-crown-c",
+   "name": "壁頂部（ギザギザの廃墟）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-crown-far",
+   "name": "遠景用の壁頂部（LOD）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-pier-8",
+   "name": "角の隅石柱",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-pier-far",
+   "name": "遠景用の隅柱（LOD）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-floor-a",
+   "name": "石畳タイル",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-floor-b",
+   "name": "石畳タイル（隆起・割れ）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-floor-c",
+   "name": "石畳タイル（土溜まり）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-floor-edge",
+   "name": "崩れた床縁",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-balustrade-a",
+   "name": "欄干",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-balustrade-b",
+   "name": "欄干（破損）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-curb-a",
+   "name": "低い縁石（展望・橋）A",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-curb-b",
+   "name": "低い縁石（展望・橋）B",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-stair-r100",
+   "name": "階段（1mセル）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-stair-r133",
+   "name": "階段（1.33mセル）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-stair-r200",
+   "name": "階段（2mセル）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-stairfar-r100",
+   "name": "遠景用の階段1m（LOD）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-stairfar-r133",
+   "name": "遠景用の階段1.33m（LOD）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-stairfar-r200",
+   "name": "遠景用の階段2m（LOD）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-retaining",
+   "name": "虚空側の擁壁",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-retaining-far",
+   "name": "遠景用の擁壁（LOD）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-landmark-bell-tower",
+   "name": "鐘楼（7F）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-landmark-aqueduct-bay",
+   "name": "水道橋ベイ（8F）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-cap-dome",
+   "name": "ドーム屋根",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-cap-spire",
+   "name": "尖塔屋根",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-far-tower-0",
+   "name": "遠景の塔0",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-far-tower-1",
+   "name": "遠景の塔1",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-far-tower-2",
+   "name": "遠景の塔2",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-far-tower-3",
+   "name": "遠景の塔3",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-far-tower-4",
+   "name": "遠景の塔4",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-far-tower-5",
+   "name": "遠景の塔5",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-tech-weapon-ring",
+   "name": "古代兵器のリング残骸（9F）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-tech-control-pillar",
+   "name": "古代の制御柱",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-tech-conduit",
+   "name": "導管・ケーブル束",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-tech-resonator-bell",
+   "name": "風鳴りの鐘・共鳴管",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-nat-rubble-small",
+   "name": "瓦礫（小）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-nat-rubble-large",
+   "name": "瓦礫（大）",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-nat-ivy-hang",
+   "name": "垂れ下がる蔦",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-nat-ivy-patch",
+   "name": "壁の蔦パッチ",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-nat-grass-tuft",
+   "name": "草むら",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-nat-grass-strip",
+   "name": "壁際の草の帯",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-nat-fern-cluster",
+   "name": "シダの群落",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-nat-white-flowers",
+   "name": "白い花の花壇",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-nat-roots",
+   "name": "根・蔓",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-nat-moss-mound",
+   "name": "苔の小山",
+   "images": [
+    {
+     "view": "front",
+     "file": "front.png"
+    },
+    {
+     "view": "angle",
+     "file": "angle.png"
+    },
+    {
+     "view": "back",
+     "file": "back.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-floor-7f",
+   "name": "第3層V4 7F 鐘楼の上層街（試遊画面）",
+   "images": [
+    {
+     "view": "7f-promenade",
+     "file": "7f-promenade.png"
+    },
+    {
+     "view": "7f-chasm-bridges",
+     "file": "7f-chasm-bridges.png"
+    },
+    {
+     "view": "7f-highbridge-down",
+     "file": "7f-highbridge-down.png"
+    },
+    {
+     "view": "7f-grandstair",
+     "file": "7f-grandstair.png"
+    },
+    {
+     "view": "7f-plaza",
+     "file": "7f-plaza.png"
+    },
+    {
+     "view": "7f-bellplaza",
+     "file": "7f-bellplaza.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-floor-8f",
+   "name": "第3層V4 8F 水道橋と機関の街（試遊画面）",
+   "images": [
+    {
+     "view": "8f-arrival",
+     "file": "8f-arrival.png"
+    },
+    {
+     "view": "8f-skybridge",
+     "file": "8f-skybridge.png"
+    },
+    {
+     "view": "8f-nave",
+     "file": "8f-nave.png"
+    },
+    {
+     "view": "8f-aqueduct",
+     "file": "8f-aqueduct.png"
+    },
+    {
+     "view": "8f-machine",
+     "file": "8f-machine.png"
+    },
+    {
+     "view": "8f-overlook9f",
+     "file": "8f-overlook9f.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-floor-9f",
+   "name": "第3層V4 9F 沈んだ街と兵器の墓所（試遊画面）",
+   "images": [
+    {
+     "view": "9f-flooded",
+     "file": "9f-flooded.png"
+    },
+    {
+     "view": "9f-ring-hero",
+     "file": "9f-ring-hero.png"
+    },
+    {
+     "view": "9f-monument",
+     "file": "9f-monument.png"
+    },
+    {
+     "view": "9f-canal",
+     "file": "9f-canal.png"
+    },
+    {
+     "view": "9f-bossapproach",
+     "file": "9f-bossapproach.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-floor-ingame",
+   "name": "第3層V4 実ゲーム画面（統合パッチ・ローカル検証）",
+   "images": [
+    {
+     "view": "game-v4-0",
+     "file": "game-v4-0.png"
+    },
+    {
+     "view": "game-v4-1",
+     "file": "game-v4-1.png"
+    },
+    {
+     "view": "game-v4-2",
+     "file": "game-v4-2.png"
+    },
+    {
+     "view": "game-walk-8f-stairs",
+     "file": "game-walk-8f-stairs.png"
+    },
+    {
+     "view": "game-walk-8f",
+     "file": "game-walk-8f.png"
+    }
+   ]
+  },
+  {
+   "id": "f3-ruins-v4-floor-hud",
+   "name": "第3層V4 階段の視界補正（前後比較）",
+   "images": [
+    {
+     "view": "stair-nofix",
+     "file": "stair-nofix.png"
+    },
+    {
+     "view": "stair-fix",
+     "file": "stair-fix.png"
+    },
+    {
+     "view": "stair7-nofix",
+     "file": "stair7-nofix.png"
+    },
+    {
+     "view": "stair7-fix",
+     "file": "stair7-fix.png"
+    }
+   ]
+  }
+ ]
+}
