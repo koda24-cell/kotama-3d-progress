@@ -9,6 +9,8 @@ on:
       - studio.css
       - workspace.js
       - illustrations.html
+      - shop.html
+      - shop-item-names.json
       - story.html
       - story-notes.json
       - ui-library/**
@@ -270,6 +272,27 @@ jobs:
               await page.locator('a[data-workspace="story"][data-key="all"]').click();
               if(await page.locator('.story-entry').count()!==26)throw Error('full story records missing');
               await page.screenshot({path:'story-gap-browser.png',fullPage:false});
+              const shop=await browser.newPage({viewport:{width:1280,height:800}});
+              const fixture={schema:1,generated_at:'test only',items:[{item_id:'sword',provisional:true,image:'runs/test/stages/cutout/v1.png',variants:[{image:'runs/test/stages/cutout/v1.png',version:1,approval:'未承認'},{image:'runs/test/stages/cutout/v2.png',version:2,approval:'未承認'}]}]};
+              let fail=false;
+              await shop.route('https://koda24-cell.github.io/koda24-cell-illustration-ai-studio/shop-assignments.json?*',r=>fail?r.fulfill({status:503}):r.fulfill({json:fixture,headers:{'access-control-allow-origin':'*'}}));
+              await shop.route('https://koda24-cell.github.io/koda24-cell-illustration-ai-studio/runs/**',r=>r.fulfill({contentType:'image/png',body:Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aXioAAAAASUVORK5CYII=','base64')}));
+              await shop.goto('http://127.0.0.1:8765/shop.html');
+              const sword=shop.locator('article[data-id="sword"]');
+              await sword.getByText('割当先：冒険者の剣',{exact:false}).waitFor();
+              await sword.locator('summary').click();
+              if(await sword.locator('.shop-variants button').count()!==2||await sword.locator('.chosen').count()!==1)throw Error('shop candidate comparison');
+              await sword.locator('.shop-variants button').nth(1).click();
+              await shop.locator('#shopZoom[open]').waitFor();
+              await shop.locator('#shopClose').click();
+              await shop.locator('a[data-workspace="shop"][data-key="category:missing"]').click();
+              if(await sword.count())throw Error('missing filter includes assigned');
+              await shop.locator('a[data-workspace="shop"][data-key="all"]').click();
+              fail=true;await shop.locator('#refresh').click();
+              await shop.getByText('配信取得失敗・前回データを保持',{exact:false}).waitFor();
+              if(!await sword.getByText('割当先：冒険者の剣',{exact:false}).count())throw Error('last valid shop feed lost');
+              await shop.close();
+
 
 
 

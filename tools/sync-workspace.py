@@ -3,7 +3,7 @@ from pathlib import Path
 import re, sys
 root=Path(__file__).resolve().parents[1]
 check="--check" in sys.argv
-for path in ("index.html","illustrations.html","ui-library/index.html","story.html"):
+for path in ("index.html","illustrations.html","ui-library/index.html","story.html","shop.html"):
     page=root/path
     before=page.read_text(encoding="utf-8")
     after=before
