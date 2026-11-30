@@ -1,0 +1,39 @@
+
+/* Shared visual system for the public production workspace. */
+:root{--studio-ink:#1d2733;--studio-muted:#647181;--studio-line:#dce3ea;--studio-paper:#fff;--studio-bg:#eef2f5;--studio-accent:#275e62;--studio-soft:#e5f0ee}
+body.studio{background:var(--studio-bg);color:var(--studio-ink);font:15px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+body.studio main{max-width:1560px;margin:auto;padding:22px clamp(14px,3vw,40px) 50px}
+.studio .studio-header{display:block;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;margin:0 0 20px}
+.studio-brand{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0 14px;border-bottom:1px solid var(--studio-line)}
+.studio-brand small{color:var(--studio-accent);font-weight:800;letter-spacing:.16em;font-size:11px}
+.studio-brand h1{color:var(--studio-ink);margin:5px 0 0;font:750 clamp(24px,3vw,34px)/1.2 system-ui,sans-serif}
+.studio-brand p{margin:5px 0 0;color:var(--studio-muted);font-size:13px}
+.studio-nav{display:flex;gap:5px;align-items:center;overflow-x:auto;white-space:nowrap;margin:0;padding:9px 0;border-bottom:1px solid var(--studio-line)}
+.studio-nav a{display:block;padding:10px 14px;color:var(--studio-muted);font-size:14px;font-weight:650;text-decoration:none;border-radius:8px;flex-shrink:0}
+.studio-nav a:hover{background:#e1e7eb;color:var(--studio-ink)}
+.studio-nav a[aria-current=page]{background:var(--studio-soft);color:var(--studio-accent)}
+.studio .studio-tabs{display:flex;gap:6px;padding:0;margin:0 0 15px;flex-wrap:wrap}
+.studio .studio-tabs button{font-size:14px;font-weight:650;padding:9px 16px;border-color:var(--studio-line);background:white;border-radius:8px}
+.studio .studio-tabs button[aria-pressed=true]{background:var(--studio-accent);color:white;border-color:var(--studio-accent)}
+.studio .studio-filter{position:sticky;top:0;z-index:3;background:rgba(238,242,245,.97);padding:10px 0;display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 8px;border-bottom:1px solid var(--studio-line);border-radius:0;box-shadow:none}
+.studio .studio-filter input{flex:1 1 230px;min-width:0}.studio .studio-filter select{min-width:0;max-width:100%;flex:0 1 auto}
+.studio .studio-filter input,.studio .studio-filter select,.studio button{font-size:13px;min-height:40px;border-radius:8px}
+.studio #refresh{background:var(--studio-accent);color:white;border:1px solid var(--studio-accent);box-shadow:none;white-space:nowrap}
+.studio [hidden]{display:none!important}
+.studio .section-heading{font-size:17px;margin:12px 0 6px;color:var(--studio-ink)}
+.studio .studio-note{font-size:12px;color:var(--studio-muted);padding:8px 0;margin:6px 0}
+.studio .studio-note summary{cursor:pointer;font-weight:650}
+.studio .studio-stats{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}
+.studio .studio-stat{display:flex;align-items:baseline;gap:8px;flex:1 1 140px;min-width:0;padding:12px 15px;background:white;border:1px solid var(--studio-line);border-radius:10px;color:var(--studio-ink)}
+.studio .studio-stat strong{font-size:24px;line-height:1;font-variant-numeric:tabular-nums}
+.studio .studio-stat span{font-size:12px;color:var(--studio-muted)}
+.studio #status,.studio #collectionStatus{font-size:12px;color:var(--studio-muted);margin:4px 0}
+.studio #grid{gap:14px;margin-top:12px;align-items:start}
+.studio article{border-color:var(--studio-line);border-radius:11px;box-shadow:none;transition:none;min-width:0;overflow-wrap:anywhere}
+.studio article:hover{transform:none;box-shadow:none}
+.studio article h2{font-size:16px;color:var(--studio-ink);line-height:1.4;margin:2px 0 6px}
+.studio article img{border-radius:6px}
+.studio :focus-visible{outline:3px solid #569b94;outline-offset:2px}
+.studio dialog{border:1px solid var(--studio-line);border-radius:12px}
+.studio dialog::backdrop{background:#16202bc9;backdrop-filter:none}
+@media(max-width:600px){body.studio main{padding:12px 12px 30px}.studio-brand{align-items:flex-start}.studio-brand p{display:none}.studio-brand h1{font-size:23px}.studio-nav a{padding:9px 11px;font-size:13px}.studio .studio-filter{position:static}.studio .studio-filter input{flex-basis:100%}.studio .studio-filter select{flex:1 1 110px}.studio .studio-stat{flex:1 1 115px;padding:10px}.studio .studio-stat strong{font-size:20px}.studio #grid{gap:9px}}
