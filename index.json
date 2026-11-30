@@ -4147,6 +4147,2365 @@
       "render_source_sha": "e661d90aee5e1375181307619afc213f0f44a00e",
       "render_run_id": 45960157429,
       "updated_at": "2026-11-27T10:21:52.475339+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-wall-base-a",
+      "name": "石積み壁（健全）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-wall-base-a/85874948d495e2fe7a3c6b52ae2e54d3b141031f69e219efbe7292267fc43614.png",
+          "sha256": "85874948d495e2fe7a3c6b52ae2e54d3b141031f69e219efbe7292267fc43614"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-wall-base-a/f52cb6c9d720ddf531e7f234da243ebb7cb52828771902087ee1385dc3920131.png",
+          "sha256": "f52cb6c9d720ddf531e7f234da243ebb7cb52828771902087ee1385dc3920131"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-wall-base-a/6c9a817fc41f59728c299d323047857a98a5d5d652da793f77c9254f694674fb.png",
+          "sha256": "6c9a817fc41f59728c299d323047857a98a5d5d652da793f77c9254f694674fb"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-wall-base-b",
+      "name": "石積み壁（尖頭窓）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-wall-base-b/1a58a982e31e7dc2370d805b5e5c6575557cfb57f016c6b173c21a9f6498bdf1.png",
+          "sha256": "1a58a982e31e7dc2370d805b5e5c6575557cfb57f016c6b173c21a9f6498bdf1"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-wall-base-b/2f55acd09dd46b2d3ff3ced0dcab48337b0bdc3fee29d6b9efcca2711fa4051d.png",
+          "sha256": "2f55acd09dd46b2d3ff3ced0dcab48337b0bdc3fee29d6b9efcca2711fa4051d"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-wall-base-b/c2844029a779cda24534969667c2b37313be87ed3e441146f7ebb3f0ea329b12.png",
+          "sha256": "c2844029a779cda24534969667c2b37313be87ed3e441146f7ebb3f0ea329b12"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-wall-base-c",
+      "name": "石積み壁（欠損）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-wall-base-c/ee4be95459ff70aab3a1ed804cde36cda3e2529e7916227330326cdc9da221a9.png",
+          "sha256": "ee4be95459ff70aab3a1ed804cde36cda3e2529e7916227330326cdc9da221a9"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-wall-base-c/e864e5bfc295f7d60338c1b41b1239fb90d45baa6a8599943503972d2758d114.png",
+          "sha256": "e864e5bfc295f7d60338c1b41b1239fb90d45baa6a8599943503972d2758d114"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-wall-base-c/60876505cde0e40d4e61727fa6a300a45acf0d8a1fb355b95510e6ac57c24ca3.png",
+          "sha256": "60876505cde0e40d4e61727fa6a300a45acf0d8a1fb355b95510e6ac57c24ca3"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-wall-base-d",
+      "name": "石積み壁（店先アーチ）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-wall-base-d/8e7678c0c80609f83075e88e87c6a8347c8342810352a3453724f3a614468614.png",
+          "sha256": "8e7678c0c80609f83075e88e87c6a8347c8342810352a3453724f3a614468614"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-wall-base-d/7ea4cb68b007e9ccfc09afdd82bcb2e838487df7dc686b29fb4b802750de76a8.png",
+          "sha256": "7ea4cb68b007e9ccfc09afdd82bcb2e838487df7dc686b29fb4b802750de76a8"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-wall-base-d/01caa47640c3b89e46be5fd9b7af1adc59aba527afd94f0cf6d674ee51dd8232.png",
+          "sha256": "01caa47640c3b89e46be5fd9b7af1adc59aba527afd94f0cf6d674ee51dd8232"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-wall-base-e",
+      "name": "古代技術の壁（回路・稼働）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-wall-base-e/8bcfbcd118196cd7841cf07cbe9b9277dc7b3a898ed7290f0348f7358b732fb5.png",
+          "sha256": "8bcfbcd118196cd7841cf07cbe9b9277dc7b3a898ed7290f0348f7358b732fb5"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-wall-base-e/fbab5954119c20432a9f34ead6d14f66e63923fccbb3a2a260b0f0cb541253b4.png",
+          "sha256": "fbab5954119c20432a9f34ead6d14f66e63923fccbb3a2a260b0f0cb541253b4"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-wall-base-e/41f80918fea39c7388ea29ab371a5d7f2963048e130cd51c1c0c82892a27b6be.png",
+          "sha256": "41f80918fea39c7388ea29ab371a5d7f2963048e130cd51c1c0c82892a27b6be"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-wall-base-f",
+      "name": "古代技術の壁（停止）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-wall-base-f/7b7f9bda8bacad7c7a87b666392424ba27949dcb3d51116047ae88788add1eed.png",
+          "sha256": "7b7f9bda8bacad7c7a87b666392424ba27949dcb3d51116047ae88788add1eed"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-wall-base-f/5e40cf5cb708ccf113f79d81b970a51ded4ab990147f7c477ac42dc8616422f9.png",
+          "sha256": "5e40cf5cb708ccf113f79d81b970a51ded4ab990147f7c477ac42dc8616422f9"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-wall-base-f/d0444c2dbee39239996c402829e2c0114fdb11800694afbb46523617a02da724.png",
+          "sha256": "d0444c2dbee39239996c402829e2c0114fdb11800694afbb46523617a02da724"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-wall-far",
+      "name": "遠景用の壁（LOD）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-wall-far/249afc89bbf8393d5e576291a06026cb1fb2341c6489796f22bed57c9f9cd41c.png",
+          "sha256": "249afc89bbf8393d5e576291a06026cb1fb2341c6489796f22bed57c9f9cd41c"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-wall-far/85279e13e4f3be057d27e67c0e5d5d635414c89a7221662533eb6e1017a400e9.png",
+          "sha256": "85279e13e4f3be057d27e67c0e5d5d635414c89a7221662533eb6e1017a400e9"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-wall-far/0fb39dd04d42fe36affd2d8803cf217057fdfa4cc4e5076d1e9b67025310d695.png",
+          "sha256": "0fb39dd04d42fe36affd2d8803cf217057fdfa4cc4e5076d1e9b67025310d695"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-wall-upper-a",
+      "name": "上階ファサード（無地）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-wall-upper-a/6d6c62869ddbc8f4c22da64fe7c1d2a9f9a32c52f1686ed1943c7c7df04169d6.png",
+          "sha256": "6d6c62869ddbc8f4c22da64fe7c1d2a9f9a32c52f1686ed1943c7c7df04169d6"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-wall-upper-a/fc948f0e86db8e07bb3c482efbfc584058688c21323ab48d9b04d67ffc34a161.png",
+          "sha256": "fc948f0e86db8e07bb3c482efbfc584058688c21323ab48d9b04d67ffc34a161"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-wall-upper-a/3d08fabdfa88ff14513840e96b51a5291b1ec2ad061924cf58e76a8e6e03ffdf.png",
+          "sha256": "3d08fabdfa88ff14513840e96b51a5291b1ec2ad061924cf58e76a8e6e03ffdf"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-wall-upper-b",
+      "name": "上階ファサード（双尖頭窓）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-wall-upper-b/4ea0ba85cf12ab7dff7b09fa774d85c6c0b2d9701338145e29dae83188643bff.png",
+          "sha256": "4ea0ba85cf12ab7dff7b09fa774d85c6c0b2d9701338145e29dae83188643bff"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-wall-upper-b/75ede9adc0b79e75cbb1e94fd6c122b0222ddd1510f50aa4fb6a2e770523ddc3.png",
+          "sha256": "75ede9adc0b79e75cbb1e94fd6c122b0222ddd1510f50aa4fb6a2e770523ddc3"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-wall-upper-b/2f7681b7f722d9683563559cf3043e20e9f34e66d24be91a7eb7def9255e89ee.png",
+          "sha256": "2f7681b7f722d9683563559cf3043e20e9f34e66d24be91a7eb7def9255e89ee"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-wall-upper-c",
+      "name": "上階ファサード（崩落穴）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-wall-upper-c/25733c1d566cbf19bc95a98470b340eeca6ebec1fbd4a724988de03b1f33d90d.png",
+          "sha256": "25733c1d566cbf19bc95a98470b340eeca6ebec1fbd4a724988de03b1f33d90d"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-wall-upper-c/65857fec2cfdc1fceb28b953c0e8cd4d384e9da8dfd58f5e91224b85beb236bd.png",
+          "sha256": "65857fec2cfdc1fceb28b953c0e8cd4d384e9da8dfd58f5e91224b85beb236bd"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-wall-upper-c/b76e8f375a700fe1976afc85d7dd32b7a2fc15a30c009a0956ba2e9521474c88.png",
+          "sha256": "b76e8f375a700fe1976afc85d7dd32b7a2fc15a30c009a0956ba2e9521474c88"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-wall-upper-d",
+      "name": "上階ファサード（共鳴円盤）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-wall-upper-d/fa749a8b0ac9e1e87b65aac22b02c627475ca46d5047898e64e528259378f6c2.png",
+          "sha256": "fa749a8b0ac9e1e87b65aac22b02c627475ca46d5047898e64e528259378f6c2"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-wall-upper-d/da69d6acf336da681cd4c0564d8cdbebda632ba0ee370c49a77cb9c649bf9307.png",
+          "sha256": "da69d6acf336da681cd4c0564d8cdbebda632ba0ee370c49a77cb9c649bf9307"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-wall-upper-d/2e5cd2ebbd33b5423e374c245efc9d3942f39a2b925ed18c6918ab6acc445b72.png",
+          "sha256": "2e5cd2ebbd33b5423e374c245efc9d3942f39a2b925ed18c6918ab6acc445b72"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-upper-far-a",
+      "name": "遠景用の上階（LOD）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-upper-far-a/bd7442e042cb4f2667275f840729acabfffd498e5c7be57ce348e4e4250c6b61.png",
+          "sha256": "bd7442e042cb4f2667275f840729acabfffd498e5c7be57ce348e4e4250c6b61"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-upper-far-a/c66262bcd810102dc84f5afc3afc5be188054542decdf5a06c1ddc2b479ec306.png",
+          "sha256": "c66262bcd810102dc84f5afc3afc5be188054542decdf5a06c1ddc2b479ec306"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-upper-far-a/98d3b7141ab2a79f40bc169b3dd0d2e2c56c81979b10655c77ef97130c73684a.png",
+          "sha256": "98d3b7141ab2a79f40bc169b3dd0d2e2c56c81979b10655c77ef97130c73684a"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-upper-far-b",
+      "name": "遠景用の上階・窓（LOD）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-upper-far-b/bcd100fecfeffb9d037fa49afa04f7f324b7c50b5247524f5f9fbcbfdcc6656d.png",
+          "sha256": "bcd100fecfeffb9d037fa49afa04f7f324b7c50b5247524f5f9fbcbfdcc6656d"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-upper-far-b/3d1fed648d4824aa32f059cab4529192f21041b17ca862898849b57e6970ee69.png",
+          "sha256": "3d1fed648d4824aa32f059cab4529192f21041b17ca862898849b57e6970ee69"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-upper-far-b/f7c64e24b8a2138a637e9db0b63b41fea9fa8011271b310c5f14f44376088119.png",
+          "sha256": "f7c64e24b8a2138a637e9db0b63b41fea9fa8011271b310c5f14f44376088119"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-crown-a",
+      "name": "壁頂部（持送り・笠石）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-crown-a/19c554c776624306d6f5d97aa1acaead1b4315d30b0d4baac2d33baabe739cea.png",
+          "sha256": "19c554c776624306d6f5d97aa1acaead1b4315d30b0d4baac2d33baabe739cea"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-crown-a/17b8d6fe8b662827c3c3746f5997cd5f0a3920cf6ea50fe11bcebba0cd4b46fe.png",
+          "sha256": "17b8d6fe8b662827c3c3746f5997cd5f0a3920cf6ea50fe11bcebba0cd4b46fe"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-crown-a/d8a059a4d38378a816a9884e03d3d10665c35733590cc8e40ab7be0588f08b78.png",
+          "sha256": "d8a059a4d38378a816a9884e03d3d10665c35733590cc8e40ab7be0588f08b78"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-crown-b",
+      "name": "壁頂部（崩れた胸壁）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-crown-b/67fc1a204fc6b546322edf5e7daed9fec06bccd5456faf71212573a7129b0f03.png",
+          "sha256": "67fc1a204fc6b546322edf5e7daed9fec06bccd5456faf71212573a7129b0f03"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-crown-b/0b21a17fd08ef6ea4465f0e3a593c32bc1934d3131757f1f627369c0238b949f.png",
+          "sha256": "0b21a17fd08ef6ea4465f0e3a593c32bc1934d3131757f1f627369c0238b949f"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-crown-b/94359e31e3842070a3c10c28ee813709c199bf7ada73e733040c8977ff09d5bd.png",
+          "sha256": "94359e31e3842070a3c10c28ee813709c199bf7ada73e733040c8977ff09d5bd"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-crown-c",
+      "name": "壁頂部（ギザギザの廃墟）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-crown-c/81b0855ff357cd49501044cb90a12e97bbefa0d977a0501aa1d38fb16d783058.png",
+          "sha256": "81b0855ff357cd49501044cb90a12e97bbefa0d977a0501aa1d38fb16d783058"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-crown-c/0902f983767606faaa8938df5564502f7b92ce231404c5e0f348e1305c9895ac.png",
+          "sha256": "0902f983767606faaa8938df5564502f7b92ce231404c5e0f348e1305c9895ac"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-crown-c/020b51a92c9e6b7ee8bcd392ad51380e7fc9eb382a0ba567ee2c0f21f58ccb59.png",
+          "sha256": "020b51a92c9e6b7ee8bcd392ad51380e7fc9eb382a0ba567ee2c0f21f58ccb59"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-crown-far",
+      "name": "遠景用の壁頂部（LOD）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-crown-far/5ca96da27ff8e5c9f867c880003f7b9c44de891723f54985a1541546156fea16.png",
+          "sha256": "5ca96da27ff8e5c9f867c880003f7b9c44de891723f54985a1541546156fea16"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-crown-far/e841217c0286612f2aa1cda9263153a5bd12cb9c6c4e44f788cad8d7b2b986f1.png",
+          "sha256": "e841217c0286612f2aa1cda9263153a5bd12cb9c6c4e44f788cad8d7b2b986f1"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-crown-far/5d546cfd9c0f38110a0cd76a556b4c9ec969c44ab84d7bce64967d87e7b3df95.png",
+          "sha256": "5d546cfd9c0f38110a0cd76a556b4c9ec969c44ab84d7bce64967d87e7b3df95"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-pier-8",
+      "name": "角の隅石柱",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-pier-8/0f35d9e28693161a21c5cd333362837e210eb6d3e78489bfdbef7ca532cdb074.png",
+          "sha256": "0f35d9e28693161a21c5cd333362837e210eb6d3e78489bfdbef7ca532cdb074"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-pier-8/d3e96cb89218b73e2020e85ad1b540acd8fb16e31f365fdd049f693c64c5166d.png",
+          "sha256": "d3e96cb89218b73e2020e85ad1b540acd8fb16e31f365fdd049f693c64c5166d"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-pier-8/12a52cb1dbe03da2f33d811f1e38386bb7d5d95ab71114076dcea2f4b86fddc8.png",
+          "sha256": "12a52cb1dbe03da2f33d811f1e38386bb7d5d95ab71114076dcea2f4b86fddc8"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-pier-far",
+      "name": "遠景用の隅柱（LOD）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-pier-far/56aafbc18c881192ba47eff04df5998a98a41af104b2b1ee26c4887ebac47c34.png",
+          "sha256": "56aafbc18c881192ba47eff04df5998a98a41af104b2b1ee26c4887ebac47c34"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-pier-far/671d0aad0610f15750b23095a7ea92d7cedafc6130ec9879ff3a9116b8af8484.png",
+          "sha256": "671d0aad0610f15750b23095a7ea92d7cedafc6130ec9879ff3a9116b8af8484"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-pier-far/777b6f34adf09fc63ae56b3684d96e0f95e8183fbf7c04b8734b4271a987f198.png",
+          "sha256": "777b6f34adf09fc63ae56b3684d96e0f95e8183fbf7c04b8734b4271a987f198"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-floor-a",
+      "name": "石畳タイル",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-floor-a/462eee53c046e9baa747bd921a046c4e10f7278e5070274926cad6fc33cfbd89.png",
+          "sha256": "462eee53c046e9baa747bd921a046c4e10f7278e5070274926cad6fc33cfbd89"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-floor-a/6c3f1554beeb515dcd1849612d2eda61bead21dfdaf1537f6731058bc847aa28.png",
+          "sha256": "6c3f1554beeb515dcd1849612d2eda61bead21dfdaf1537f6731058bc847aa28"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-floor-a/185245f22c0cd1468500da30280ec7aafadd2690fb16e98d2553247b47c9dc15.png",
+          "sha256": "185245f22c0cd1468500da30280ec7aafadd2690fb16e98d2553247b47c9dc15"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-floor-b",
+      "name": "石畳タイル（隆起・割れ）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-floor-b/7783c1ea2b705cab22c7ee6b9e2ab90cfed68970dbbb88d996b7abb96dfa49b7.png",
+          "sha256": "7783c1ea2b705cab22c7ee6b9e2ab90cfed68970dbbb88d996b7abb96dfa49b7"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-floor-b/37693e83c498169334d9bd8a81f614f626bf679f743701dfa7c494955d7e828c.png",
+          "sha256": "37693e83c498169334d9bd8a81f614f626bf679f743701dfa7c494955d7e828c"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-floor-b/65f545ffd89bc546c60afe4c82b2ac29d165372d1c9a33ae864f326afe6f2d77.png",
+          "sha256": "65f545ffd89bc546c60afe4c82b2ac29d165372d1c9a33ae864f326afe6f2d77"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-floor-c",
+      "name": "石畳タイル（土溜まり）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-floor-c/4efe8458ab4ac3783d8fd6433cd5b72abab423aa5542a3cdbb42cfee348602a2.png",
+          "sha256": "4efe8458ab4ac3783d8fd6433cd5b72abab423aa5542a3cdbb42cfee348602a2"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-floor-c/18955303eace10e185b98ae1e8408384f8b259fe43ef74423bd688b2e31e771f.png",
+          "sha256": "18955303eace10e185b98ae1e8408384f8b259fe43ef74423bd688b2e31e771f"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-floor-c/7fd23ec79499a9a9112bc3b6f668c1e6d075c0b19b8c81e6ff0df336f2224bef.png",
+          "sha256": "7fd23ec79499a9a9112bc3b6f668c1e6d075c0b19b8c81e6ff0df336f2224bef"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-floor-edge",
+      "name": "崩れた床縁",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-floor-edge/e40478e497543dec0d3550ab07537b2928e74453abca15d6348c36095f02d4ed.png",
+          "sha256": "e40478e497543dec0d3550ab07537b2928e74453abca15d6348c36095f02d4ed"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-floor-edge/2a92100ffaae485742cab5800df44ffc66a6b13d57bdc47fba8f87c409157e8f.png",
+          "sha256": "2a92100ffaae485742cab5800df44ffc66a6b13d57bdc47fba8f87c409157e8f"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-floor-edge/ae6dbacd9a0f0a95b7e45a586fd83cfdcc782e9e889b29edd262003cf46bba1e.png",
+          "sha256": "ae6dbacd9a0f0a95b7e45a586fd83cfdcc782e9e889b29edd262003cf46bba1e"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-balustrade-a",
+      "name": "欄干",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-balustrade-a/50e8b698b71c039af7bbf2114e62ffdc96810580f60c13026f11a250b197d9dd.png",
+          "sha256": "50e8b698b71c039af7bbf2114e62ffdc96810580f60c13026f11a250b197d9dd"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-balustrade-a/75346b3cbf419c23ccb3360c2d0d08d9e7354946408351b668f62b634f167409.png",
+          "sha256": "75346b3cbf419c23ccb3360c2d0d08d9e7354946408351b668f62b634f167409"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-balustrade-a/a3183ea46ba70b8f9a1bfa1248d1381a350a3a286f7ac5dd8ae90fa29e9b54aa.png",
+          "sha256": "a3183ea46ba70b8f9a1bfa1248d1381a350a3a286f7ac5dd8ae90fa29e9b54aa"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-balustrade-b",
+      "name": "欄干（破損）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-balustrade-b/93330f91c8b25f4630f26c6f1777893e98540ddb228ab37e53f195bad00b85ff.png",
+          "sha256": "93330f91c8b25f4630f26c6f1777893e98540ddb228ab37e53f195bad00b85ff"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-balustrade-b/5f008bdd3257d8f57d4fb934291ad712fc124d945575a78ea05f8a98e97e329d.png",
+          "sha256": "5f008bdd3257d8f57d4fb934291ad712fc124d945575a78ea05f8a98e97e329d"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-balustrade-b/b3bdd2bda56be6165e2847b11c9b046e602b9bf809dc989e6859f74717735530.png",
+          "sha256": "b3bdd2bda56be6165e2847b11c9b046e602b9bf809dc989e6859f74717735530"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-curb-a",
+      "name": "低い縁石（展望・橋）A",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-curb-a/d57ba4f9d681c0d955fcf57dcf1d65b57a90e00d2205d0b1fa876da02df0ce2e.png",
+          "sha256": "d57ba4f9d681c0d955fcf57dcf1d65b57a90e00d2205d0b1fa876da02df0ce2e"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-curb-a/ebc44e50d5073713e541cbb4317d268aaa12539ac2fcf2a305680dc638c4533d.png",
+          "sha256": "ebc44e50d5073713e541cbb4317d268aaa12539ac2fcf2a305680dc638c4533d"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-curb-a/e49f1619aabdfbbdeae4b9d9635c11fbc0357324d921930bf582adb0d83dfeca.png",
+          "sha256": "e49f1619aabdfbbdeae4b9d9635c11fbc0357324d921930bf582adb0d83dfeca"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-curb-b",
+      "name": "低い縁石（展望・橋）B",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-curb-b/e4584ae5770b1777fb543f77b749b64c8511d3ca00cbd8c11db08ca4b6f4b780.png",
+          "sha256": "e4584ae5770b1777fb543f77b749b64c8511d3ca00cbd8c11db08ca4b6f4b780"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-curb-b/7150b3c2c6831d5eecdc20313d6911518f8285b65b38d47abfc7817fa98dc7a2.png",
+          "sha256": "7150b3c2c6831d5eecdc20313d6911518f8285b65b38d47abfc7817fa98dc7a2"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-curb-b/f079a4ffd121e329113522a413f76f4e56fdc2fd59b743ee45ef1fdce0f1a04d.png",
+          "sha256": "f079a4ffd121e329113522a413f76f4e56fdc2fd59b743ee45ef1fdce0f1a04d"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-stair-r100",
+      "name": "階段（1mセル）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-stair-r100/4c0bac13f971b3e6eb84eab08c7a9c33373aaeefffd7944a9e23c310a62514cb.png",
+          "sha256": "4c0bac13f971b3e6eb84eab08c7a9c33373aaeefffd7944a9e23c310a62514cb"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-stair-r100/6d9ee41f46766817ddf38e80bdfe09dc0407759f5afd5cbcddfca2b98dc2ab12.png",
+          "sha256": "6d9ee41f46766817ddf38e80bdfe09dc0407759f5afd5cbcddfca2b98dc2ab12"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-stair-r100/f8c5d84fe79e3b15f899b12cd948ae9b74737ec802d21681d20273ca51e632f8.png",
+          "sha256": "f8c5d84fe79e3b15f899b12cd948ae9b74737ec802d21681d20273ca51e632f8"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-stair-r133",
+      "name": "階段（1.33mセル）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-stair-r133/c39fd6b14a9dd7d9552da1878f19ed6e7d17d190ebf220bb57ae0eda1b856454.png",
+          "sha256": "c39fd6b14a9dd7d9552da1878f19ed6e7d17d190ebf220bb57ae0eda1b856454"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-stair-r133/3569b152ef83e02e888e4a2d4a6886d22f0db71cf44989058dca74683285e57e.png",
+          "sha256": "3569b152ef83e02e888e4a2d4a6886d22f0db71cf44989058dca74683285e57e"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-stair-r133/93e7c30787d8adc1111a7a3a203004ebe3cc847abf5c5cb85f334121ce1b9101.png",
+          "sha256": "93e7c30787d8adc1111a7a3a203004ebe3cc847abf5c5cb85f334121ce1b9101"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-stair-r200",
+      "name": "階段（2mセル）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-stair-r200/08e836ba2dd397c71bc96833cf0e7f3f0ce60deb120e8f8e8ba04cc16f56983c.png",
+          "sha256": "08e836ba2dd397c71bc96833cf0e7f3f0ce60deb120e8f8e8ba04cc16f56983c"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-stair-r200/d0744332d81e4073b7055bed29399fa20f8075d38e8890a1f87816a88ae21fae.png",
+          "sha256": "d0744332d81e4073b7055bed29399fa20f8075d38e8890a1f87816a88ae21fae"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-stair-r200/a5ede02c0abe73d2f2af5c7ff734c565ff3a1879d5cb14af46e4d9db510eff38.png",
+          "sha256": "a5ede02c0abe73d2f2af5c7ff734c565ff3a1879d5cb14af46e4d9db510eff38"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-stairfar-r100",
+      "name": "遠景用の階段1m（LOD）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-stairfar-r100/492395565af4d527f942f521f3db24496213c3c4ccd6930dd6592f12d160a412.png",
+          "sha256": "492395565af4d527f942f521f3db24496213c3c4ccd6930dd6592f12d160a412"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-stairfar-r100/0379ebdcdc1ee8f427c0374eb90bcfd57d67ca68f745715661121918b505ab6c.png",
+          "sha256": "0379ebdcdc1ee8f427c0374eb90bcfd57d67ca68f745715661121918b505ab6c"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-stairfar-r100/5040e692c604431bdc40aa0de3e32d6391ce77dc1de3427f63c17c3a65b3602a.png",
+          "sha256": "5040e692c604431bdc40aa0de3e32d6391ce77dc1de3427f63c17c3a65b3602a"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-stairfar-r133",
+      "name": "遠景用の階段1.33m（LOD）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-stairfar-r133/ece446a573266f2158e5edc7d980ecba0c8c46822e47fb605aea4aec1d4db6d9.png",
+          "sha256": "ece446a573266f2158e5edc7d980ecba0c8c46822e47fb605aea4aec1d4db6d9"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-stairfar-r133/7bd8a0d4d23e8ab0dfdf1dc3bb911326ed2130d31d193c26baf653ed4de3d5b1.png",
+          "sha256": "7bd8a0d4d23e8ab0dfdf1dc3bb911326ed2130d31d193c26baf653ed4de3d5b1"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-stairfar-r133/9a96d2ec0a838b6c35e18cc79abe6e989670d73a8493da2e816ab412a2fd12fa.png",
+          "sha256": "9a96d2ec0a838b6c35e18cc79abe6e989670d73a8493da2e816ab412a2fd12fa"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-stairfar-r200",
+      "name": "遠景用の階段2m（LOD）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-stairfar-r200/890cebc2d7a1dd5b3a6a0108272876077ca24d2cb09d96c76b6e6c1678f4cb3d.png",
+          "sha256": "890cebc2d7a1dd5b3a6a0108272876077ca24d2cb09d96c76b6e6c1678f4cb3d"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-stairfar-r200/588f385f56d54dbca061e0691a2f84977e05405f2b24f04a79defb19a5330e1b.png",
+          "sha256": "588f385f56d54dbca061e0691a2f84977e05405f2b24f04a79defb19a5330e1b"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-stairfar-r200/b7a5dfdaac6508177b86588a5ed1f0ee6d13fba16426c8981b1fc7cfd4c25d40.png",
+          "sha256": "b7a5dfdaac6508177b86588a5ed1f0ee6d13fba16426c8981b1fc7cfd4c25d40"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-retaining",
+      "name": "虚空側の擁壁",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-retaining/66aeda681745018559f8c9eba26660acb59ce32b3f952e8b058b164222c4dfe8.png",
+          "sha256": "66aeda681745018559f8c9eba26660acb59ce32b3f952e8b058b164222c4dfe8"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-retaining/f92c73354c7deca5de6e6035a2f569927bedc15da1dc862ba79cbb28824c3767.png",
+          "sha256": "f92c73354c7deca5de6e6035a2f569927bedc15da1dc862ba79cbb28824c3767"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-retaining/41b3f13b4591164ff599fb66b123438c43ce90fc1bc9df8f9b3c37fcac6e1c89.png",
+          "sha256": "41b3f13b4591164ff599fb66b123438c43ce90fc1bc9df8f9b3c37fcac6e1c89"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-retaining-far",
+      "name": "遠景用の擁壁（LOD）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-retaining-far/c17c0cd8250b5f52a5127a9d3489749ec91ea6f94423e62f765a2492b8d44c7b.png",
+          "sha256": "c17c0cd8250b5f52a5127a9d3489749ec91ea6f94423e62f765a2492b8d44c7b"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-retaining-far/fd4064e68636d3c2fa7633e80fb148823cab6a48262fff035507f4c6d941d925.png",
+          "sha256": "fd4064e68636d3c2fa7633e80fb148823cab6a48262fff035507f4c6d941d925"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-retaining-far/3687462803b554f1676f703083e6db6eeae584c2db323cfcca00661a8fcf248e.png",
+          "sha256": "3687462803b554f1676f703083e6db6eeae584c2db323cfcca00661a8fcf248e"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-landmark-bell-tower",
+      "name": "鐘楼（7F）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-landmark-bell-tower/133b46133a51a0d010207e3813c4e0c0dd3ede56a4ce6e894852efbfb0efe1c3.png",
+          "sha256": "133b46133a51a0d010207e3813c4e0c0dd3ede56a4ce6e894852efbfb0efe1c3"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-landmark-bell-tower/19586d2d41bf7fc169930fa7e934fdf95c0e75d7c9053fe929ac28d5804a99f9.png",
+          "sha256": "19586d2d41bf7fc169930fa7e934fdf95c0e75d7c9053fe929ac28d5804a99f9"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-landmark-bell-tower/8d5061adc15003303fd72f34cb861ee84c6a3e72c8ec19a4390f26157add2ca1.png",
+          "sha256": "8d5061adc15003303fd72f34cb861ee84c6a3e72c8ec19a4390f26157add2ca1"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-landmark-aqueduct-bay",
+      "name": "水道橋ベイ（8F）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-landmark-aqueduct-bay/f4ea19cbf1328775070282054b19b4d722cae69ddc353e5ee5e20115b810eddc.png",
+          "sha256": "f4ea19cbf1328775070282054b19b4d722cae69ddc353e5ee5e20115b810eddc"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-landmark-aqueduct-bay/d78152fc35eb1c40f63e1f95d188a44d6d4096fdc3a9a2bdc94c6df6a8558d9c.png",
+          "sha256": "d78152fc35eb1c40f63e1f95d188a44d6d4096fdc3a9a2bdc94c6df6a8558d9c"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-landmark-aqueduct-bay/60b46fc73090e4d3f3da842e6c47ab22e2f6902d72f277567432524583b48008.png",
+          "sha256": "60b46fc73090e4d3f3da842e6c47ab22e2f6902d72f277567432524583b48008"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-cap-dome",
+      "name": "ドーム屋根",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-cap-dome/97be4d09e2f931ec2653541b6ad6c2a9db5869036f4b1c9106fb50ffb20d714a.png",
+          "sha256": "97be4d09e2f931ec2653541b6ad6c2a9db5869036f4b1c9106fb50ffb20d714a"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-cap-dome/49d9ad08e3c6760e3788a1895c1a001e0a7416b56b8c0ccacf22c282d310d684.png",
+          "sha256": "49d9ad08e3c6760e3788a1895c1a001e0a7416b56b8c0ccacf22c282d310d684"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-cap-dome/6e23903813f5c0486512548c12e6440efae5a199082104517a3000ca6b535fc3.png",
+          "sha256": "6e23903813f5c0486512548c12e6440efae5a199082104517a3000ca6b535fc3"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-cap-spire",
+      "name": "尖塔屋根",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-cap-spire/dadf7e2374a647a51ed5f8dad962e6f4c37d40452a79f47a353eaec03e0d2554.png",
+          "sha256": "dadf7e2374a647a51ed5f8dad962e6f4c37d40452a79f47a353eaec03e0d2554"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-cap-spire/5edc3967f3a75a9f42e18ca0cd16230ee9f68b46449d5b4c578c4592b555a1b9.png",
+          "sha256": "5edc3967f3a75a9f42e18ca0cd16230ee9f68b46449d5b4c578c4592b555a1b9"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-cap-spire/81bd333d02eeb55859a5e3c25dab86d56741440b09ada840c9ed28b16429389d.png",
+          "sha256": "81bd333d02eeb55859a5e3c25dab86d56741440b09ada840c9ed28b16429389d"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-far-tower-0",
+      "name": "遠景の塔0",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-far-tower-0/23925f6ea472db48eb36a9a8bf6fc46279efccbbe4a10f8e3c3579bb6bda12b5.png",
+          "sha256": "23925f6ea472db48eb36a9a8bf6fc46279efccbbe4a10f8e3c3579bb6bda12b5"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-far-tower-0/02092b6badf5247ea8190779d51d75863b91caf6bf7a53095f6ccda3edda1e2f.png",
+          "sha256": "02092b6badf5247ea8190779d51d75863b91caf6bf7a53095f6ccda3edda1e2f"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-far-tower-0/39cb37ba0ec806e17d25cc7c0f9cbfdf2c675eb86acd8bb06464f93261005946.png",
+          "sha256": "39cb37ba0ec806e17d25cc7c0f9cbfdf2c675eb86acd8bb06464f93261005946"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-far-tower-1",
+      "name": "遠景の塔1",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-far-tower-1/25852a868327575398aa04ba229148d593a0d897cdbc9effb884dd7a608626a5.png",
+          "sha256": "25852a868327575398aa04ba229148d593a0d897cdbc9effb884dd7a608626a5"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-far-tower-1/32172f29bbfe167afd8401822449bc5f9ad83cf5b279bc7692fb2e81ec08eed7.png",
+          "sha256": "32172f29bbfe167afd8401822449bc5f9ad83cf5b279bc7692fb2e81ec08eed7"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-far-tower-1/2ff90ae620a2f0a29b69493bf5cb0c49da9e56796c89a3b5c4e443ec4a9b005f.png",
+          "sha256": "2ff90ae620a2f0a29b69493bf5cb0c49da9e56796c89a3b5c4e443ec4a9b005f"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-far-tower-2",
+      "name": "遠景の塔2",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-far-tower-2/55444437c31b17c98e7ad8c80e79fa1a50203f97bac4b4cdf17abaf3f2f37a91.png",
+          "sha256": "55444437c31b17c98e7ad8c80e79fa1a50203f97bac4b4cdf17abaf3f2f37a91"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-far-tower-2/584222ce9a90c2274c14a4029d8e171767202715fbba6f6be9a9ccbc2793c238.png",
+          "sha256": "584222ce9a90c2274c14a4029d8e171767202715fbba6f6be9a9ccbc2793c238"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-far-tower-2/cbc6008e71ee546d87d0d0dde6dfd944d68bea8ff6cdf12b80eb4edc898a951c.png",
+          "sha256": "cbc6008e71ee546d87d0d0dde6dfd944d68bea8ff6cdf12b80eb4edc898a951c"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-far-tower-3",
+      "name": "遠景の塔3",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-far-tower-3/4df887a7dc85059486ec022a11c8580b846ec80d99687f06d4ac6a88f758a080.png",
+          "sha256": "4df887a7dc85059486ec022a11c8580b846ec80d99687f06d4ac6a88f758a080"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-far-tower-3/e1a92108a8fe488f2531d09b75500105614273a13aa183f3c6609f4a966cdc57.png",
+          "sha256": "e1a92108a8fe488f2531d09b75500105614273a13aa183f3c6609f4a966cdc57"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-far-tower-3/bb9522542a8cb06d7e5f8ca4cc1670a884c258dff78d3ad16588374ea0583193.png",
+          "sha256": "bb9522542a8cb06d7e5f8ca4cc1670a884c258dff78d3ad16588374ea0583193"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-far-tower-4",
+      "name": "遠景の塔4",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-far-tower-4/05a78de08f6bcc742327ce94ee0f82e7a347365476edcaaf47b9d21a81ef8b66.png",
+          "sha256": "05a78de08f6bcc742327ce94ee0f82e7a347365476edcaaf47b9d21a81ef8b66"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-far-tower-4/10ad316b82072e10331ace731c2af870b6315bff83ef05e259ee8aed54d6fdbc.png",
+          "sha256": "10ad316b82072e10331ace731c2af870b6315bff83ef05e259ee8aed54d6fdbc"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-far-tower-4/8628b0ed2e251f97582fcaab1503346122e9e8cdc4e449380f3a0c1e11f9c7e9.png",
+          "sha256": "8628b0ed2e251f97582fcaab1503346122e9e8cdc4e449380f3a0c1e11f9c7e9"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-far-tower-5",
+      "name": "遠景の塔5",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-far-tower-5/cc7c0f9adee4aa0d9c0979502f2a284dc8e5fc838dc137917ce666de384d84f4.png",
+          "sha256": "cc7c0f9adee4aa0d9c0979502f2a284dc8e5fc838dc137917ce666de384d84f4"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-far-tower-5/f2551c7a6875ee4e4eaa3e3e7b62c1e8176c961150ae56eea3ceef22a4e3ad9d.png",
+          "sha256": "f2551c7a6875ee4e4eaa3e3e7b62c1e8176c961150ae56eea3ceef22a4e3ad9d"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-far-tower-5/46bc3817e9a0e6bc9fcfbc9efbb4cbdea438630f762afbe7ec132e9edf8891c5.png",
+          "sha256": "46bc3817e9a0e6bc9fcfbc9efbb4cbdea438630f762afbe7ec132e9edf8891c5"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-tech-weapon-ring",
+      "name": "古代兵器のリング残骸（9F）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-tech-weapon-ring/afcdf2165e086175c54cd0c3d4df92068a7fd6516abe9fffb2a411e9b7e894b8.png",
+          "sha256": "afcdf2165e086175c54cd0c3d4df92068a7fd6516abe9fffb2a411e9b7e894b8"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-tech-weapon-ring/f9886250445ca40c2078af8747266bc643bdf9d4028764b7df5dda3f1cbde4f8.png",
+          "sha256": "f9886250445ca40c2078af8747266bc643bdf9d4028764b7df5dda3f1cbde4f8"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-tech-weapon-ring/5cc6115b2a884a00fda1b01c9566cac83b2f05768c693e53c54bf0d03292d2da.png",
+          "sha256": "5cc6115b2a884a00fda1b01c9566cac83b2f05768c693e53c54bf0d03292d2da"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-tech-control-pillar",
+      "name": "古代の制御柱",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-tech-control-pillar/8ffebb6801fc6121307a039f85f04507dfc323ae3f7a18f359fcb643454bf613.png",
+          "sha256": "8ffebb6801fc6121307a039f85f04507dfc323ae3f7a18f359fcb643454bf613"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-tech-control-pillar/97ec22bb7b7e9d68610bb422c09dd4ea3e3a574250257572fb65a11819216097.png",
+          "sha256": "97ec22bb7b7e9d68610bb422c09dd4ea3e3a574250257572fb65a11819216097"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-tech-control-pillar/3e566637f2d4b363b2081d4cc48a16063576b2e7fabd55944e5bb2ecba8298e9.png",
+          "sha256": "3e566637f2d4b363b2081d4cc48a16063576b2e7fabd55944e5bb2ecba8298e9"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-tech-conduit",
+      "name": "導管・ケーブル束",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-tech-conduit/373938ab458070143e32e054a2a876677300118e758d927e0c6a759bcdbab26e.png",
+          "sha256": "373938ab458070143e32e054a2a876677300118e758d927e0c6a759bcdbab26e"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-tech-conduit/ebf045342f91107505fc8177772cc7855e6f12a4a8d46b9b2ad77ba863ae9f2b.png",
+          "sha256": "ebf045342f91107505fc8177772cc7855e6f12a4a8d46b9b2ad77ba863ae9f2b"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-tech-conduit/47f704af509f51d37ca114a22156ee55c02e1076f839038a3e63132bc8cac6c4.png",
+          "sha256": "47f704af509f51d37ca114a22156ee55c02e1076f839038a3e63132bc8cac6c4"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-tech-resonator-bell",
+      "name": "風鳴りの鐘・共鳴管",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-tech-resonator-bell/56fa8e84ce73fa3150d6dbc22e83ccc61821db92e2704b501115e16aa2e5f1f3.png",
+          "sha256": "56fa8e84ce73fa3150d6dbc22e83ccc61821db92e2704b501115e16aa2e5f1f3"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-tech-resonator-bell/72266e9e8bd61f093d5daf6382da6ebd32f307937668f62290d51649f34ead34.png",
+          "sha256": "72266e9e8bd61f093d5daf6382da6ebd32f307937668f62290d51649f34ead34"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-tech-resonator-bell/5a35afeba8cf7fc7e737caf35d3bcaa38fe6b66e1ec59aabd827875b02788053.png",
+          "sha256": "5a35afeba8cf7fc7e737caf35d3bcaa38fe6b66e1ec59aabd827875b02788053"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-nat-rubble-small",
+      "name": "瓦礫（小）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-nat-rubble-small/33452fdc4be2fcff9d727152d856986a531c31fe5c46de40284b55225e4a65c5.png",
+          "sha256": "33452fdc4be2fcff9d727152d856986a531c31fe5c46de40284b55225e4a65c5"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-nat-rubble-small/952a5b7db6fa6b439a027a61731ed3e7196ec23c69ccd497a835892932e5ad69.png",
+          "sha256": "952a5b7db6fa6b439a027a61731ed3e7196ec23c69ccd497a835892932e5ad69"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-nat-rubble-small/fd4102ff0f6cb74eaf6e0be7d59a0a315856a4e6af3276f0d05ba4cf25f01504.png",
+          "sha256": "fd4102ff0f6cb74eaf6e0be7d59a0a315856a4e6af3276f0d05ba4cf25f01504"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-nat-rubble-large",
+      "name": "瓦礫（大）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-nat-rubble-large/c48d19908d256b41daca8fe3c5079de9175e18e2d75b77c574c1d48766bd3e87.png",
+          "sha256": "c48d19908d256b41daca8fe3c5079de9175e18e2d75b77c574c1d48766bd3e87"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-nat-rubble-large/f43a4f18ca437b11fb87e1dc2ec1108e4ee16bea35ddf4928758ba8fa6adc9ef.png",
+          "sha256": "f43a4f18ca437b11fb87e1dc2ec1108e4ee16bea35ddf4928758ba8fa6adc9ef"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-nat-rubble-large/92929288a7b37cf92f40a5d25dbb726a3a1e3c2c2d8d8836e88b71318699a344.png",
+          "sha256": "92929288a7b37cf92f40a5d25dbb726a3a1e3c2c2d8d8836e88b71318699a344"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-nat-ivy-hang",
+      "name": "垂れ下がる蔦",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-nat-ivy-hang/7b676ada6cd98a5b0c246a20c7703b423db9069a3cc56ae51e06cc93721b291d.png",
+          "sha256": "7b676ada6cd98a5b0c246a20c7703b423db9069a3cc56ae51e06cc93721b291d"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-nat-ivy-hang/564c3d9c44c385c52358b1c5af865c3e0cb01039b3d3c09d8954db7520edd68c.png",
+          "sha256": "564c3d9c44c385c52358b1c5af865c3e0cb01039b3d3c09d8954db7520edd68c"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-nat-ivy-hang/e607774e6c8995063928e89a22cf2408a32212382fcb176a8c8c50741c3cb5e4.png",
+          "sha256": "e607774e6c8995063928e89a22cf2408a32212382fcb176a8c8c50741c3cb5e4"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-nat-ivy-patch",
+      "name": "壁の蔦パッチ",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-nat-ivy-patch/44f220fec209dddb6c3326bcab8e7e56e759c46d0861574226241b6160641427.png",
+          "sha256": "44f220fec209dddb6c3326bcab8e7e56e759c46d0861574226241b6160641427"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-nat-ivy-patch/785dcdd144c864f50a1639865e351250467e6f7da5c84909a032598cccf07ce7.png",
+          "sha256": "785dcdd144c864f50a1639865e351250467e6f7da5c84909a032598cccf07ce7"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-nat-ivy-patch/1999dd03bb3db8709597ef2fecb65cf71756177ecf9a57cf1d4bf969d7f7f3c7.png",
+          "sha256": "1999dd03bb3db8709597ef2fecb65cf71756177ecf9a57cf1d4bf969d7f7f3c7"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-nat-grass-tuft",
+      "name": "草むら",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-nat-grass-tuft/2d64a6ce79660f52612b1e290cc73535044d3ac9d619ccc49ad8802db6d65a1b.png",
+          "sha256": "2d64a6ce79660f52612b1e290cc73535044d3ac9d619ccc49ad8802db6d65a1b"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-nat-grass-tuft/6b7c305979160ec19f4a1b4d13836466b5e94c12612e24b3f0ca247609aa88da.png",
+          "sha256": "6b7c305979160ec19f4a1b4d13836466b5e94c12612e24b3f0ca247609aa88da"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-nat-grass-tuft/a109595ff4ff038dfc4c79357fc58608f90aa3a58159a476c0bb025051781b12.png",
+          "sha256": "a109595ff4ff038dfc4c79357fc58608f90aa3a58159a476c0bb025051781b12"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-nat-grass-strip",
+      "name": "壁際の草の帯",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-nat-grass-strip/96e5d59a7dfd371652f847b672f3b98829773ae8fece0d21e6c72b06164e303c.png",
+          "sha256": "96e5d59a7dfd371652f847b672f3b98829773ae8fece0d21e6c72b06164e303c"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-nat-grass-strip/f601e8f390241b3f5d39e3643afae2ec90d255d76bcf7e858155bcf19b819b62.png",
+          "sha256": "f601e8f390241b3f5d39e3643afae2ec90d255d76bcf7e858155bcf19b819b62"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-nat-grass-strip/de7c61200a18e58b3b0c82776e7f05c802894f64c2976f3a15569f60c7d9d45c.png",
+          "sha256": "de7c61200a18e58b3b0c82776e7f05c802894f64c2976f3a15569f60c7d9d45c"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-nat-fern-cluster",
+      "name": "シダの群落",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-nat-fern-cluster/37304ffb514ab6150dbf29c9e6d5d762bb6094a89b8e69f20c75ad1e9ab1eeaa.png",
+          "sha256": "37304ffb514ab6150dbf29c9e6d5d762bb6094a89b8e69f20c75ad1e9ab1eeaa"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-nat-fern-cluster/2b3db80a36b443cd2688604993d5013fb78ea623636bfba4b2d187b1992c1f65.png",
+          "sha256": "2b3db80a36b443cd2688604993d5013fb78ea623636bfba4b2d187b1992c1f65"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-nat-fern-cluster/c660a4a43eecc793f4a79a68a5ab475e66ccdadb8321539cad20ab589cb1d835.png",
+          "sha256": "c660a4a43eecc793f4a79a68a5ab475e66ccdadb8321539cad20ab589cb1d835"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-nat-white-flowers",
+      "name": "白い花の花壇",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-nat-white-flowers/995aa5051dd338731dc13a7d87b56a40deaa0f95d7daee0f2ccc38f2295f1b10.png",
+          "sha256": "995aa5051dd338731dc13a7d87b56a40deaa0f95d7daee0f2ccc38f2295f1b10"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-nat-white-flowers/fe4b5478c6fefed7218b2d1314be3478e13e796f9353dbb72a076cba7949671b.png",
+          "sha256": "fe4b5478c6fefed7218b2d1314be3478e13e796f9353dbb72a076cba7949671b"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-nat-white-flowers/8d70ebc75e85ef686d7d204becb322fe039d57fca5fbca6b142e75fe632e5373.png",
+          "sha256": "8d70ebc75e85ef686d7d204becb322fe039d57fca5fbca6b142e75fe632e5373"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-nat-roots",
+      "name": "根・蔓",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-nat-roots/dcbaca62b773c348396ac032c5ff60d1f9434db4d673b25ebf2dc6d1135ee4f4.png",
+          "sha256": "dcbaca62b773c348396ac032c5ff60d1f9434db4d673b25ebf2dc6d1135ee4f4"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-nat-roots/59f391f659101d814967c551ef7bf32d928c4164cbd4107a63004832f14f424c.png",
+          "sha256": "59f391f659101d814967c551ef7bf32d928c4164cbd4107a63004832f14f424c"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-nat-roots/314488b704e5ff302b74c3b9a8612c39d11253ba4ddca5ac34d3924f2bcba5ed.png",
+          "sha256": "314488b704e5ff302b74c3b9a8612c39d11253ba4ddca5ac34d3924f2bcba5ed"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-nat-moss-mound",
+      "name": "苔の小山",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "front",
+          "path": "renders/f3-ruins-v4-nat-moss-mound/1fb13a3c33fb4c2d227a07b89bbdd1fe74d0f614222e53f707324135804c29e5.png",
+          "sha256": "1fb13a3c33fb4c2d227a07b89bbdd1fe74d0f614222e53f707324135804c29e5"
+        },
+        {
+          "view": "angle",
+          "path": "renders/f3-ruins-v4-nat-moss-mound/f97a52839847e952054abbe5f6485147928658c115a8f57021eb436631e632d5.png",
+          "sha256": "f97a52839847e952054abbe5f6485147928658c115a8f57021eb436631e632d5"
+        },
+        {
+          "view": "back",
+          "path": "renders/f3-ruins-v4-nat-moss-mound/fda1681c7e32ea9b146915ff791cb0d4cb2b1742de287e1f711a3cda03ee1245.png",
+          "sha256": "fda1681c7e32ea9b146915ff791cb0d4cb2b1742de287e1f711a3cda03ee1245"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-floor-7f",
+      "name": "第3層V4 7F 鐘楼の上層街（試遊画面）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "7f-promenade",
+          "path": "renders/f3-ruins-v4-floor-7f/61ae451bb5d9891b8de74c94cbb7c5918a99b7fe6578cfdaffceb3c8a8d2759c.png",
+          "sha256": "61ae451bb5d9891b8de74c94cbb7c5918a99b7fe6578cfdaffceb3c8a8d2759c"
+        },
+        {
+          "view": "7f-chasm-bridges",
+          "path": "renders/f3-ruins-v4-floor-7f/a895cf762e114ed6511e33aa73c0e3f53c64db278e4c17ce24b842750a002538.png",
+          "sha256": "a895cf762e114ed6511e33aa73c0e3f53c64db278e4c17ce24b842750a002538"
+        },
+        {
+          "view": "7f-highbridge-down",
+          "path": "renders/f3-ruins-v4-floor-7f/c550f37b577a200bca2aa85637008f4a71f29602e3b177654eaebe71045356ea.png",
+          "sha256": "c550f37b577a200bca2aa85637008f4a71f29602e3b177654eaebe71045356ea"
+        },
+        {
+          "view": "7f-grandstair",
+          "path": "renders/f3-ruins-v4-floor-7f/b892689148ed54b26edb7fbbcf0abb5bc72b260696bac7e2427a094b6c212a73.png",
+          "sha256": "b892689148ed54b26edb7fbbcf0abb5bc72b260696bac7e2427a094b6c212a73"
+        },
+        {
+          "view": "7f-plaza",
+          "path": "renders/f3-ruins-v4-floor-7f/42527f9a3869f54cdac00cfdc35034cd0d22fb7a02a99516f7a40c4993bc3893.png",
+          "sha256": "42527f9a3869f54cdac00cfdc35034cd0d22fb7a02a99516f7a40c4993bc3893"
+        },
+        {
+          "view": "7f-bellplaza",
+          "path": "renders/f3-ruins-v4-floor-7f/b1f56a66e4f47a5f249867040b1edaa8cb15d96d612036f86fa7d1055a5c1f7a.png",
+          "sha256": "b1f56a66e4f47a5f249867040b1edaa8cb15d96d612036f86fa7d1055a5c1f7a"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-floor-8f",
+      "name": "第3層V4 8F 水道橋と機関の街（試遊画面）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "8f-arrival",
+          "path": "renders/f3-ruins-v4-floor-8f/c8634df983c51666ca9f891ecf54b5e58e22c075325da556ab6d9b7182e291b5.png",
+          "sha256": "c8634df983c51666ca9f891ecf54b5e58e22c075325da556ab6d9b7182e291b5"
+        },
+        {
+          "view": "8f-skybridge",
+          "path": "renders/f3-ruins-v4-floor-8f/0bdff9c07e408b5dcada30f7e84f5e9e5688e1f1d41f2a3ae88534cd9d3da722.png",
+          "sha256": "0bdff9c07e408b5dcada30f7e84f5e9e5688e1f1d41f2a3ae88534cd9d3da722"
+        },
+        {
+          "view": "8f-nave",
+          "path": "renders/f3-ruins-v4-floor-8f/e8f727b9fdc194d3b77dab733c968e99faa6bb20e618394911d455deb018fbd1.png",
+          "sha256": "e8f727b9fdc194d3b77dab733c968e99faa6bb20e618394911d455deb018fbd1"
+        },
+        {
+          "view": "8f-aqueduct",
+          "path": "renders/f3-ruins-v4-floor-8f/406e94a867b1538b3029a5bfb3a844a43fa9a1a182ef064bc071dd8dc05d5bd2.png",
+          "sha256": "406e94a867b1538b3029a5bfb3a844a43fa9a1a182ef064bc071dd8dc05d5bd2"
+        },
+        {
+          "view": "8f-machine",
+          "path": "renders/f3-ruins-v4-floor-8f/777d80812589098cf703a4bb310a84b6a7f5947bd464573577512dc2ea1a7482.png",
+          "sha256": "777d80812589098cf703a4bb310a84b6a7f5947bd464573577512dc2ea1a7482"
+        },
+        {
+          "view": "8f-overlook9f",
+          "path": "renders/f3-ruins-v4-floor-8f/043458e944f7b2fe2699e0d70c95d556d7efe777c836a4dd466913aba80ac0ca.png",
+          "sha256": "043458e944f7b2fe2699e0d70c95d556d7efe777c836a4dd466913aba80ac0ca"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-floor-9f",
+      "name": "第3層V4 9F 沈んだ街と兵器の墓所（試遊画面）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "9f-flooded",
+          "path": "renders/f3-ruins-v4-floor-9f/ada84862af2989117d4980783ce62d11178fdea6a3f09ae68ee18619b7869166.png",
+          "sha256": "ada84862af2989117d4980783ce62d11178fdea6a3f09ae68ee18619b7869166"
+        },
+        {
+          "view": "9f-ring-hero",
+          "path": "renders/f3-ruins-v4-floor-9f/a9d0af80ff5c5fb120ee762ddfe36d66c66ef3aee76370e8316b8702e30a387a.png",
+          "sha256": "a9d0af80ff5c5fb120ee762ddfe36d66c66ef3aee76370e8316b8702e30a387a"
+        },
+        {
+          "view": "9f-monument",
+          "path": "renders/f3-ruins-v4-floor-9f/bf6ec87869fcbb67a6b5b8ce75163eb7fa80a98704d147a7b16b3cb52d2acc50.png",
+          "sha256": "bf6ec87869fcbb67a6b5b8ce75163eb7fa80a98704d147a7b16b3cb52d2acc50"
+        },
+        {
+          "view": "9f-canal",
+          "path": "renders/f3-ruins-v4-floor-9f/0c80e9ad3af5b16af90aacf7d5b80b3101e082dee2c4b6f4e364241a40bd0f69.png",
+          "sha256": "0c80e9ad3af5b16af90aacf7d5b80b3101e082dee2c4b6f4e364241a40bd0f69"
+        },
+        {
+          "view": "9f-bossapproach",
+          "path": "renders/f3-ruins-v4-floor-9f/08a83060378a4c7d4c4de774a22966ccc538dfe95db0e8a9a9b6fcf0ebd2def8.png",
+          "sha256": "08a83060378a4c7d4c4de774a22966ccc538dfe95db0e8a9a9b6fcf0ebd2def8"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-floor-ingame",
+      "name": "第3層V4 実ゲーム画面（統合パッチ・ローカル検証）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "game-v4-0",
+          "path": "renders/f3-ruins-v4-floor-ingame/9bf0b160de66abc71f620c386299105a039f4ec2575119872dd859b0431c7e63.png",
+          "sha256": "9bf0b160de66abc71f620c386299105a039f4ec2575119872dd859b0431c7e63"
+        },
+        {
+          "view": "game-v4-1",
+          "path": "renders/f3-ruins-v4-floor-ingame/ae55e931fd42fc965b08e04a380df27a0be746a6748e28086b9a618be4cc7261.png",
+          "sha256": "ae55e931fd42fc965b08e04a380df27a0be746a6748e28086b9a618be4cc7261"
+        },
+        {
+          "view": "game-v4-2",
+          "path": "renders/f3-ruins-v4-floor-ingame/fd23e83871f476dcea4d5ea963f3ed2ae0c42b2bcf0e78f29b0d77a7921c3fcf.png",
+          "sha256": "fd23e83871f476dcea4d5ea963f3ed2ae0c42b2bcf0e78f29b0d77a7921c3fcf"
+        },
+        {
+          "view": "game-walk-8f-stairs",
+          "path": "renders/f3-ruins-v4-floor-ingame/368678155808e84c42d40e968b835fdc08115a0f3ce463e2c5bbbfe0b651ccd7.png",
+          "sha256": "368678155808e84c42d40e968b835fdc08115a0f3ce463e2c5bbbfe0b651ccd7"
+        },
+        {
+          "view": "game-walk-8f",
+          "path": "renders/f3-ruins-v4-floor-ingame/311ffa47b786768c605b0ff385f931cc1c4839a5585bc59ecd2b2f790dc9e70d.png",
+          "sha256": "311ffa47b786768c605b0ff385f931cc1c4839a5585bc59ecd2b2f790dc9e70d"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
+    },
+    {
+      "id": "f3-ruins-v4-floor-hud",
+      "name": "第3層V4 階段の視界補正（前後比較）",
+      "floor": "第3層 遺跡都市",
+      "images": [
+        {
+          "view": "stair-nofix",
+          "path": "renders/f3-ruins-v4-floor-hud/d144be4275c7144808e71382c4aa8ef57c9ec7f43eac3e30ca637bc046dd51f0.png",
+          "sha256": "d144be4275c7144808e71382c4aa8ef57c9ec7f43eac3e30ca637bc046dd51f0"
+        },
+        {
+          "view": "stair-fix",
+          "path": "renders/f3-ruins-v4-floor-hud/87ee6b58f9c32a934c757ebaa4353764520adab5db626345d6d976f838362790.png",
+          "sha256": "87ee6b58f9c32a934c757ebaa4353764520adab5db626345d6d976f838362790"
+        },
+        {
+          "view": "stair7-nofix",
+          "path": "renders/f3-ruins-v4-floor-hud/122040805f0adc0d7164c46209cac49c0015d91b74439121f4434c26b0e0b7f4.png",
+          "sha256": "122040805f0adc0d7164c46209cac49c0015d91b74439121f4434c26b0e0b7f4"
+        },
+        {
+          "view": "stair7-fix",
+          "path": "renders/f3-ruins-v4-floor-hud/f63669ef859b54f14bfcfbf72c3292b719e4b70a4ccc4c2073ae0473d20bff7d.png",
+          "sha256": "f63669ef859b54f14bfcfbf72c3292b719e4b70a4ccc4c2073ae0473d20bff7d"
+        }
+      ],
+      "designs": [],
+      "progress_images": [],
+      "render_updated_at": "2026-11-30T04:27:59.618985+00:00",
+      "render_version": "V4 Claude 2026-11-30",
+      "render_source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "render_run_id": 46353326576,
+      "render_approval_state": "NOT_APPROVED",
+      "history": [],
+      "version": "V4 Claude 2026-11-30",
+      "status": "承認待ち",
+      "run_id": 46353326576,
+      "source_sha": "e627548244d912882b280c7a0df716919eee53b3",
+      "approval_state": "NOT_APPROVED",
+      "updated_at": "2026-11-30T04:27:59.618985+00:00"
     }
   ]
 }
