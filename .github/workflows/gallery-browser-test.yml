@@ -9,6 +9,8 @@ on:
       - studio.css
       - workspace.js
       - illustrations.html
+      - story.html
+      - story-notes.json
       - ui-library/**
       - tools/sync-workspace.py
   pull_request:
@@ -229,6 +231,33 @@ jobs:
               await page.goto('http://127.0.0.1:8765/ui-library/index.html?list=category%3Agauges');
               await page.waitForFunction(()=>document.querySelectorAll('#grid article').length>0&&document.querySelector('#category').value==='gauges');
               if(await page.locator('#workspaceSelection').textContent()!=='ゲージ')throw Error('UI list title missing');
+              await page.locator('.nav-section').filter({has:page.locator('a[data-workspace="story"][data-key="all"]')}).locator('summary').click();
+              await page.locator('a[data-workspace="story"][data-key="all"]').click();
+              await page.waitForURL('**/story.html');
+              await page.waitForFunction(()=>document.querySelectorAll('.story-entry').length>=7);
+              const notes=await (await page.request.get('http://127.0.0.1:8765/story-notes.json')).json();
+              if(await page.locator('.story-entry').count()!==notes.items.length)throw Error('story archive count');
+              await page.locator('a[data-workspace="story"][data-key="category:narration"]').click();
+              if(await page.locator('.story-entry').count()!==1||!await page.locator('.story-entry pre').isVisible())throw Error('narration list failed');
+              if((await page.locator('.story-entry pre').textContent())!==notes.items.find(r=>r.id==='narration').text)throw Error('original narration text altered');
+              await page.locator('a[data-workspace="story"][data-key="all"]').click();
+              await page.locator('#search').fill('通行証');
+              if(!await page.locator('.story-entry[data-id="f1"]').count())throw Error('story event search failed');
+              await page.locator('#search').fill('');
+              await page.goto('http://127.0.0.1:8765/story.html?list=category%3Aarchive');
+              await page.waitForFunction(()=>document.querySelectorAll('.story-entry').length===1);
+              if((await page.locator('.story-entry pre').textContent())!==notes.items.find(r=>r.id==='full').text)throw Error('full original archive mismatch');
+              await page.screenshot({path:'story-browser.png',fullPage:false});
+              const storyMobile=await browser.newPage({viewport:{width:390,height:844},isMobile:true,hasTouch:true,deviceScaleFactor:1});
+              await storyMobile.goto('http://127.0.0.1:8765/story.html?list=category%3Anarration');
+              await storyMobile.waitForFunction(()=>document.querySelectorAll('.story-entry').length===1);
+              if(await storyMobile.evaluate(()=>document.documentElement.scrollWidth>innerWidth+1))throw Error('story mobile overflow');
+              await storyMobile.locator('#mobileNavToggle').click();
+              await storyMobile.locator('a[data-workspace="story"][data-key="category:events"]').click();
+              if(await storyMobile.locator('body.nav-open').count())throw Error('story mobile sidebar not closed');
+              if(!await storyMobile.locator('.story-entry[data-id="f1"]').count())throw Error('story mobile event list');
+              await storyMobile.close();
+
 
 
 
@@ -244,4 +273,5 @@ jobs:
             scene-layout.png
             *-mobile.png
             *-cache-proof.png
+            story-browser.png
           retention-days: 14
