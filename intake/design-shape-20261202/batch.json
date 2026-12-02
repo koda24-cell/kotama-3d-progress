@@ -1,0 +1,57 @@
+{
+  "floor": "技術研究",
+  "version": "20261202-v1",
+  "status": "制作中",
+  "approval_state": "NOT_APPROVED",
+  "publication_cleared": true,
+  "source_repository": "koda24-cell/kotama-no-bouken",
+  "source_commit": "de240f9faf911ad0f1850c1d4b92df277b744cf2",
+  "source_runs": [
+    46791849208,
+    46787024734
+  ],
+  "items": [
+    {
+      "id": "design-shape-multiview",
+      "name": "造形研究：複数方向からの曲面・部品復元",
+      "images": [
+        {
+          "file": "reconstructed_front.png",
+          "view": "正面",
+          "sha256": "27b655929ba0e8e5d302378ec61dfc29060b56a9292e716bedf5b27add8c5122"
+        },
+        {
+          "file": "reconstructed_angle.png",
+          "view": "斜め",
+          "sha256": "6d8305ec1e0fdb046a143a1ae765132c6b8d65c64d5ebafc4e402d687131c261"
+        },
+        {
+          "file": "reconstructed_side.png",
+          "view": "側面",
+          "sha256": "08883c71183ee58f4c40d51ee4cc2bc808643b30359e0d15bea74607624e8f5b"
+        }
+      ]
+    },
+    {
+      "id": "design-shape-depth-relief",
+      "name": "造形研究：AI深度からの紋章復元",
+      "images": [
+        {
+          "file": "front.png",
+          "view": "正面",
+          "sha256": "5cf8ccaa8168e07bc061992a42954f6a4acaae652028cb59be00939301731c55"
+        },
+        {
+          "file": "angle.png",
+          "view": "斜め",
+          "sha256": "571c5f1cc4cf5152b6a83c651a5dee2fbc21ca22032bd26da50fe50a633a002d"
+        },
+        {
+          "file": "side.png",
+          "view": "側面",
+          "sha256": "5affdd82924770feeaa12b6dcc6da40f1e77d59085f7dd6c26979eb2749e753c"
+        }
+      ]
+    }
+  ]
+}
