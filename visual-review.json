@@ -3,10 +3,10 @@
   "advisory": true,
   "execution": {
     "event": "schedule",
-    "run_id": "46644680131",
+    "run_id": "46870088473",
     "run_attempt": "1",
     "source_sha": "38c96b15e0045c28ee612c66b8bc6f7d4a1af71d",
-    "evaluated_at": "2026-12-01T12:20:07.843626+00:00",
+    "evaluated_at": "2026-12-02T11:21:31.792761+00:00",
     "registry_sha256": "47700444d629c61ed8f07f9bf093db72ecef8f54394b084db18370e7fc913ac0",
     "models": 152,
     "views": 496,
