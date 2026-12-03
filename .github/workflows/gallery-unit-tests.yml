@@ -1,5 +1,6 @@
 name: 3D progress registry regression tests
 on:
+  workflow_dispatch:
   push:
     branches: [feature/artifact-intake-history-approval-20261124, main]
     paths:
@@ -18,3 +19,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 -m unittest discover -s tools/3d-progress -v
+      - name: Check deployed sites and data feeds
+        if: github.event_name == 'workflow_dispatch'
+        run: python3 tools/check-public-connections.py | tee -a "$GITHUB_STEP_SUMMARY"

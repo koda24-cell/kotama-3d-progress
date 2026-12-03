@@ -25,3 +25,9 @@ python3 -m unittest discover -s tools/3d-progress -v
 
 ## 公開設定
 Settings → Pages → Deploy from a branch → main / (root) → Save。RawGitHackは使用しない。ゲーム本体の非公開確認環境は別管理。
+
+### 図面の登録と公開接続の確認
+
+図面取り込みはソースrun・ClamAV・PNGハッシュを検証し、`3d-progress-data` の台帳を使って差分を作成する。main上の実行だけがデータブランチ向けレビューPRを開く。作業ブランチで手動実行した場合は取得、スキャン、台帳への登録検証までを行う。
+
+公開接続は `python3 tools/check-public-connections.py`、または Actions の **3D progress registry regression tests** の手動実行で確認する。公式サイトから公開ゲームへの接続、BGMサンプル、進捗台帳とPNG、Illustration Studioのショップ台帳とPNGを読み取りで確認する。
