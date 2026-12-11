@@ -3,10 +3,10 @@
   "advisory": true,
   "execution": {
     "event": "schedule",
-    "run_id": "48492917839",
+    "run_id": "48683682744",
     "run_attempt": "1",
     "source_sha": "c39b985647c71ed45d329a8bd09510c267f9b780",
-    "evaluated_at": "2026-12-10T07:08:35.034535+00:00",
+    "evaluated_at": "2026-12-11T00:42:56.175742+00:00",
     "registry_sha256": "47700444d629c61ed8f07f9bf093db72ecef8f54394b084db18370e7fc913ac0",
     "models": 152,
     "views": 496,
@@ -626,7 +626,7 @@
             "sha256": "95b6100aff73104e85e5741f61c06037e0310b70d04e59458a9091bf4e075e37",
             "scores": {
               "silhouette": 0.4044,
-              "material": 0.3488,
+              "material": 0.3489,
               "lighting": 0.1289
             }
           }
@@ -743,7 +743,7 @@
             "sha256": "20fdcdc5f7b7c728e40f87887fa1ccf6bacc28ffb2529ffc299ed5ac3959cdc4",
             "scores": {
               "silhouette": 0.1993,
-              "material": 0.4969,
+              "material": 0.497,
               "lighting": 0.1657
             }
           }
@@ -898,7 +898,7 @@
             "view": "angle",
             "sha256": "84847954b6a43e4c7e8dcb403729c9e417919498f9af96b00ad514e9238c2367",
             "scores": {
-              "silhouette": 0.2236,
+              "silhouette": 0.2237,
               "material": 0.4315,
               "lighting": 0.1247
             }
@@ -1133,7 +1133,7 @@
             "sha256": "b90178bf37e3b0bea82cc482f80215912da653c6f0060f4bc1c5d61e6d826753",
             "scores": {
               "silhouette": 0.3685,
-              "material": 0.5713,
+              "material": 0.5712,
               "lighting": 0.2032
             }
           }
@@ -1280,7 +1280,7 @@
             "sha256": "a9cb4b89cb3db0a9d62ec90a71c2b601a04496703b1460ce21672cb72dc654c9",
             "scores": {
               "silhouette": 0.4723,
-              "material": 0.2874,
+              "material": 0.2875,
               "lighting": 0.155
             }
           },
@@ -1701,7 +1701,7 @@
             "scores": {
               "silhouette": 0.1361,
               "material": 0.2816,
-              "lighting": 0.0923
+              "lighting": 0.0922
             }
           },
           {
@@ -2173,7 +2173,7 @@
             "view": "angle",
             "sha256": "7ce670d52bfbe28323dcd4931467ce46ecc580aa3159ccb8ddf01b3280eee4b3",
             "scores": {
-              "silhouette": 0.1818,
+              "silhouette": 0.1819,
               "material": 0.1545,
               "lighting": 0.0851
             }
@@ -2779,7 +2779,7 @@
             "view": "front",
             "sha256": "22f1e9a398c0f9f36c277bb2bb1f9f6eb1018456d430fff378ba5892e0589390",
             "scores": {
-              "silhouette": 0.2019,
+              "silhouette": 0.202,
               "material": 0.4546,
               "lighting": 0.243
             }
@@ -3218,7 +3218,7 @@
             "sha256": "8626ac032eeb921eac5ac3fafbfcd82870cfd0eba6d102bc9c3b36fd32ec9394",
             "scores": {
               "silhouette": 0.4468,
-              "material": 0.4639,
+              "material": 0.464,
               "lighting": 0.163
             }
           },
@@ -3566,7 +3566,7 @@
             "sha256": "e936c69755166c98de251bca4f06c898bf9ab5057ed39c9fcc38184ccdf5d537",
             "scores": {
               "silhouette": 0.2201,
-              "material": 0.7475,
+              "material": 0.7476,
               "lighting": 0.3028
             }
           },
@@ -4422,7 +4422,7 @@
             "scores": {
               "silhouette": 0.0886,
               "material": 0.2758,
-              "lighting": 0.3712
+              "lighting": 0.3711
             }
           }
         ],
@@ -5056,7 +5056,7 @@
             "view": "front",
             "sha256": "56aafbc18c881192ba47eff04df5998a98a41af104b2b1ee26c4887ebac47c34",
             "scores": {
-              "silhouette": 0.3184,
+              "silhouette": 0.3185,
               "material": 0.3534,
               "lighting": 0.0993
             }
@@ -5098,7 +5098,7 @@
             "sha256": "6c3f1554beeb515dcd1849612d2eda61bead21dfdaf1537f6731058bc847aa28",
             "scores": {
               "silhouette": 0.0525,
-              "material": 0.3508,
+              "material": 0.3509,
               "lighting": 0.1031
             }
           }
@@ -5641,7 +5641,7 @@
             "view": "angle",
             "sha256": "d78152fc35eb1c40f63e1f95d188a44d6d4096fdc3a9a2bdc94c6df6a8558d9c",
             "scores": {
-              "silhouette": 0.4092,
+              "silhouette": 0.4093,
               "material": 0.3025,
               "lighting": 0.0467
             }
@@ -5920,7 +5920,7 @@
             "view": "front",
             "sha256": "afcdf2165e086175c54cd0c3d4df92068a7fd6516abe9fffb2a411e9b7e894b8",
             "scores": {
-              "silhouette": 0.1075,
+              "silhouette": 0.1076,
               "material": 0.4505,
               "lighting": 0.0782
             }
@@ -6017,7 +6017,7 @@
             "sha256": "56fa8e84ce73fa3150d6dbc22e83ccc61821db92e2704b501115e16aa2e5f1f3",
             "scores": {
               "silhouette": 0.1165,
-              "material": 0.7882,
+              "material": 0.7883,
               "lighting": 0.1924
             }
           },
