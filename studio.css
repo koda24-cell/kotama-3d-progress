@@ -89,3 +89,41 @@ body.studio.workspace main{margin:0 0 0 var(--side-width);max-width:none;min-wid
 @media(max-width:1000px) and (min-width:761px){body.studio.workspace{--side-width:238px}.studio.workspace #grid.list-mode .model-row{grid-template-columns:minmax(150px,190px) minmax(0,1fr)}.studio.workspace #grid.list-mode .illustration-row{grid-template-columns:95px minmax(0,1fr)}.studio.workspace #grid.list-mode .illustration-row .files{grid-column:2;grid-row:5;border:0;padding:0}}
 @media(max-width:760px){body.studio.workspace{--side-width:min(320px,88vw)}body.studio.workspace main{margin:0;padding:13px 12px 32px}.studio-sidebar{transform:translateX(-105%);transition:transform .2s ease}.studio.workspace.nav-open .studio-sidebar{transform:none}.studio.workspace .mobile-nav-toggle{display:inline-block;background:#233741;color:white;border:0;padding:9px 13px;min-height:40px;white-space:nowrap}.studio.workspace.nav-open .workspace-overlay{display:block;position:fixed;inset:0;background:#121c2690;z-index:7;border:0;border-radius:0}.studio.workspace .studio-brand{flex-wrap:wrap}.studio.workspace #grid.list-mode .model-row{grid-template-columns:1fr;gap:9px}.studio.workspace #grid.list-mode .model-meta{grid-column:1}.studio.workspace #grid.list-mode .illustration-row{grid-template-columns:86px minmax(0,1fr);gap:5px 10px}.studio.workspace #grid.list-mode .illustration-row .thumb img{height:90px}.studio.workspace #grid.list-mode .illustration-row .files{grid-column:2;grid-row:5;border:0;padding:0}.studio.workspace .studio-filter{position:static}.studio.workspace .studio-filter .view-switch{margin-left:0}.studio.workspace #grid.list-mode .model-media .model-views{grid-template-columns:repeat(auto-fill,minmax(100px,1fr))}}
 @media(prefers-reduced-motion:reduce){.studio-sidebar{transition:none}}
+
+/* Quality pass 2026-12-13: editorial / Pinterest-inspired asset browsing. */
+:root{--studio-ink:#17242e;--studio-muted:#687782;--studio-line:#dfe6e3;--studio-bg:#f3f1ea;--studio-accent:#1f5f5b;--studio-soft:#e2efea;--studio-gold:#c49a55}
+body.studio.workspace{background:radial-gradient(ellipse at 82% -10%,#dcebe2 0,transparent 42%),linear-gradient(180deg,#f7f4ec,#eef2f0 520px,#f3f1ea)}
+.studio-sidebar{background:radial-gradient(ellipse at 20% 0,#2d5a5e 0,transparent 48%),linear-gradient(180deg,#14262f,#101e27 58%,#0d1a22);box-shadow:18px 0 44px rgba(16,34,43,.16)}
+.side-brand strong{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;font-size:24px;letter-spacing:.04em}.side-brand small{color:#d8bd87}
+.studio-sidebar .nav-section summary{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.06);border-radius:12px}
+.studio-sidebar .nav-section[open] summary{background:rgba(255,255,255,.1)}
+.studio .studio-sidebar .nav-links a{border-radius:10px;transition:background .18s,color .18s,transform .18s}
+.studio .studio-sidebar .nav-links a:hover{transform:translateX(3px)}
+.studio .studio-sidebar .nav-links a[aria-current=page]{background:linear-gradient(135deg,#eef3df,#d9eadf);box-shadow:0 8px 22px rgba(0,0,0,.18)}
+.studio.workspace .studio-brand h1{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;letter-spacing:.03em}
+.studio.workspace .studio-brand small{color:var(--studio-gold);letter-spacing:.24em}
+.studio.workspace .studio-filter{top:12px;z-index:6;padding:12px;border:1px solid rgba(203,216,210,.9);border-radius:18px;background:rgba(255,255,252,.88);backdrop-filter:blur(16px) saturate(1.25);box-shadow:0 16px 42px rgba(23,42,48,.1)}
+.studio .studio-filter input,.studio .studio-filter select,.studio button{border-radius:999px}
+.studio .studio-filter input{padding-inline:18px;background:#f2f3ee;border:1px solid transparent}
+.studio .studio-filter input:focus{background:#fff;border-color:#8db8ad;outline:3px solid rgba(86,155,148,.22)}
+.studio .studio-tabs button{border-radius:999px;transition:.18s}.studio .studio-tabs button:hover{transform:translateY(-1px);border-color:#9dbcb2}
+.studio .studio-stat{border-radius:16px;border-color:rgba(203,216,210,.85);background:linear-gradient(145deg,#fff,#f4f6ef);box-shadow:0 10px 28px rgba(23,42,48,.055)}
+.studio .studio-stat strong{font-family:Georgia,serif;color:#1f5f5b}
+.studio article{background:#fffefa;border-radius:18px;box-shadow:0 8px 26px rgba(23,42,48,.055);transition:transform .22s ease,box-shadow .22s ease,border-color .22s}
+.studio article:hover{transform:translateY(-4px);box-shadow:0 20px 44px rgba(23,42,48,.12);border-color:#b9cec4}
+.studio article img{border-radius:12px}
+.studio.workspace #grid.gallery-mode{display:block;columns:4;column-gap:16px}
+.studio.workspace #grid.gallery-mode article{break-inside:avoid;margin:0 0 16px;padding:12px}
+.studio.workspace #grid.gallery-mode article img{width:100%;height:auto;transition:transform .4s ease}
+.studio.workspace #grid.gallery-mode article:hover img{transform:scale(1.025)}
+.studio .tags span,.studio .tag{border-radius:999px!important}
+.studio dialog{border-radius:22px;box-shadow:0 34px 90px rgba(8,24,30,.34);padding:20px}
+.studio dialog::backdrop{background:rgba(10,25,31,.72);backdrop-filter:blur(10px)}
+.studio-backtop{position:fixed;right:22px;bottom:22px;z-index:9;width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:#1f5f5b;color:#fff;box-shadow:0 16px 36px rgba(23,42,48,.28);opacity:0;pointer-events:none;transform:translateY(10px);transition:.22s}
+.studio-backtop.visible{opacity:1;pointer-events:auto;transform:none}
+.studio-search-hint{font-size:11px;color:var(--studio-muted);white-space:nowrap}.studio-search-hint kbd{border:1px solid #ccd8d2;border-bottom-width:2px;border-radius:5px;background:#fff;padding:1px 6px;font-family:inherit}
+@media(max-width:1500px){.studio.workspace #grid.gallery-mode{columns:3}}
+@media(max-width:1050px){.studio.workspace #grid.gallery-mode{columns:2}}
+@media(max-width:760px){.studio.workspace .studio-filter{top:0;border-radius:14px}.studio.workspace #grid.gallery-mode{columns:2;column-gap:10px}.studio.workspace #grid.gallery-mode article{margin-bottom:10px;padding:8px}.studio-search-hint{display:none}.studio-backtop{right:14px;bottom:14px}}
+@media(max-width:430px){.studio.workspace #grid.gallery-mode{columns:1}}
+@media(prefers-reduced-motion:reduce){.studio article,.studio .studio-sidebar .nav-links a,.studio-backtop{transition:none}.studio article:hover{transform:none}}

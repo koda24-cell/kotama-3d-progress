@@ -16,3 +16,14 @@ for(const a of links){if(a.dataset.workspace===root)a.addEventListener('click',e
 document.addEventListener('change',e=>{if(['floor','kind','category','format'].includes(e.target.id))sync()});by('modelsTab')?.addEventListener('click',sync);by('scenesTab')?.addEventListener('click',sync);
 const initial=new URL(location.href).searchParams.get('list');if(root==='ui'){document.addEventListener('studio-ui-ready',()=>{if(initial&&links.some(a=>a.dataset.workspace===root&&a.dataset.key===initial))choose(initial);else sync()},{once:true});if(by('category').options.length>1){if(initial&&links.some(a=>a.dataset.workspace===root&&a.dataset.key===initial))choose(initial);else sync()}}else if(initial&&links.some(a=>a.dataset.workspace===root&&a.dataset.key===initial))choose(initial);else sync();
 })();
+/* Quality pass: keyboard search, view shortcut, back-to-top, image loading hints. */
+(()=>{const search=document.querySelector('.studio-filter input[type="search"],.studio-filter input:not([type])');
+if(search&&!document.querySelector('.studio-search-hint')){const hint=document.createElement('span');hint.className='studio-search-hint';hint.innerHTML='<kbd>/</kbd> 検索';search.after(hint)}
+document.addEventListener('keydown',e=>{const tag=document.activeElement?.tagName;const typing=['INPUT','TEXTAREA','SELECT'].includes(tag)||document.activeElement?.isContentEditable;
+if(e.key==='/'&&!typing&&search){e.preventDefault();search.focus();search.select()}
+if((e.key==='g'||e.key==='G')&&!typing){const buttons=[...document.querySelectorAll('.view-switch button')];const next=buttons.find(b=>b.getAttribute('aria-pressed')!=='true');next?.click()}});
+const top=document.createElement('button');top.type='button';top.className='studio-backtop';top.textContent='↑';top.setAttribute('aria-label','ページの先頭へ戻る');
+top.onclick=()=>window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});document.body.append(top);
+const onScroll=()=>top.classList.toggle('visible',scrollY>700);addEventListener('scroll',onScroll,{passive:true});onScroll();
+const enhance=()=>document.querySelectorAll('img:not([data-quality])').forEach(img=>{img.dataset.quality='1';if(!img.hasAttribute('loading'))img.loading='lazy';img.decoding='async'});
+enhance();new MutationObserver(enhance).observe(document.body,{childList:true,subtree:true});})();
