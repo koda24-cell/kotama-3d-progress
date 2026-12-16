@@ -3,10 +3,10 @@
   "advisory": true,
   "execution": {
     "event": "schedule",
-    "run_id": "49750440454",
+    "run_id": "49880459295",
     "run_attempt": "1",
     "source_sha": "75f28f8d20aae13d147deceaa2c3dd1cfd4f728f",
-    "evaluated_at": "2026-12-16T08:11:05.606782+00:00",
+    "evaluated_at": "2026-12-16T19:09:52.487754+00:00",
     "registry_sha256": "47700444d629c61ed8f07f9bf093db72ecef8f54394b084db18370e7fc913ac0",
     "models": 152,
     "views": 496,
@@ -938,7 +938,7 @@
             "sha256": "4adff41c213be2dfad581125a2af49b59ea5fd7a02f95c311cc94fce762f22e4",
             "scores": {
               "silhouette": 0.3138,
-              "material": 0.5311,
+              "material": 0.5312,
               "lighting": 0.1102
             }
           }
@@ -1241,7 +1241,7 @@
             "sha256": "d032e397f8a543ee5f268177cc7b4ac89d153b982b1e4baf97ae2b665ff13480",
             "scores": {
               "silhouette": 0.4607,
-              "material": 0.3514,
+              "material": 0.3513,
               "lighting": 0.0574
             }
           },
@@ -2173,7 +2173,7 @@
             "view": "angle",
             "sha256": "7ce670d52bfbe28323dcd4931467ce46ecc580aa3159ccb8ddf01b3280eee4b3",
             "scores": {
-              "silhouette": 0.1819,
+              "silhouette": 0.1818,
               "material": 0.1545,
               "lighting": 0.0851
             }
@@ -3566,7 +3566,7 @@
             "sha256": "e936c69755166c98de251bca4f06c898bf9ab5057ed39c9fcc38184ccdf5d537",
             "scores": {
               "silhouette": 0.2201,
-              "material": 0.7476,
+              "material": 0.7475,
               "lighting": 0.3028
             }
           },
@@ -4674,7 +4674,7 @@
             "scores": {
               "silhouette": 0.2681,
               "material": 0.4613,
-              "lighting": 0.0612
+              "lighting": 0.0613
             }
           },
           {
