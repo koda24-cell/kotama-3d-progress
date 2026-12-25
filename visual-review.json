@@ -3,10 +3,10 @@
   "advisory": true,
   "execution": {
     "event": "schedule",
-    "run_id": "51670604199",
+    "run_id": "51704489280",
     "run_attempt": "1",
     "source_sha": "75f28f8d20aae13d147deceaa2c3dd1cfd4f728f",
-    "evaluated_at": "2026-12-24T21:33:31.829623+00:00",
+    "evaluated_at": "2026-12-25T01:50:58.900876+00:00",
     "registry_sha256": "47700444d629c61ed8f07f9bf093db72ecef8f54394b084db18370e7fc913ac0",
     "models": 152,
     "views": 496,
@@ -938,7 +938,7 @@
             "sha256": "4adff41c213be2dfad581125a2af49b59ea5fd7a02f95c311cc94fce762f22e4",
             "scores": {
               "silhouette": 0.3138,
-              "material": 0.5311,
+              "material": 0.5312,
               "lighting": 0.1102
             }
           }
@@ -1241,7 +1241,7 @@
             "sha256": "d032e397f8a543ee5f268177cc7b4ac89d153b982b1e4baf97ae2b665ff13480",
             "scores": {
               "silhouette": 0.4607,
-              "material": 0.3514,
+              "material": 0.3513,
               "lighting": 0.0574
             }
           },
@@ -1701,7 +1701,7 @@
             "scores": {
               "silhouette": 0.1361,
               "material": 0.2816,
-              "lighting": 0.0923
+              "lighting": 0.0922
             }
           },
           {
@@ -2779,7 +2779,7 @@
             "view": "front",
             "sha256": "22f1e9a398c0f9f36c277bb2bb1f9f6eb1018456d430fff378ba5892e0589390",
             "scores": {
-              "silhouette": 0.202,
+              "silhouette": 0.2019,
               "material": 0.4546,
               "lighting": 0.243
             }
@@ -3257,7 +3257,7 @@
             "sha256": "35b108b96358ab499be559a761b6ad706ea69da87210750b880eb2e88c2c906b",
             "scores": {
               "silhouette": 0.1651,
-              "material": 0.3959,
+              "material": 0.3958,
               "lighting": 0.1258
             }
           },
@@ -3739,7 +3739,7 @@
             "view": "front",
             "sha256": "1a4ad32682410b38962ba2e15fa6b8f99c0533c2a56e1cdbb1d11981ff9b8aa8",
             "scores": {
-              "silhouette": 0.5791,
+              "silhouette": 0.579,
               "material": 0.5219,
               "lighting": 0.0983
             }
@@ -4578,7 +4578,7 @@
             "scores": {
               "silhouette": 0.1922,
               "material": 0.6369,
-              "lighting": 0.0733
+              "lighting": 0.0734
             }
           },
           {
@@ -5610,7 +5610,7 @@
             "sha256": "19586d2d41bf7fc169930fa7e934fdf95c0e75d7c9053fe929ac28d5804a99f9",
             "scores": {
               "silhouette": 0.1587,
-              "material": 0.6758,
+              "material": 0.6759,
               "lighting": 0.0619
             }
           }
@@ -6017,7 +6017,7 @@
             "sha256": "56fa8e84ce73fa3150d6dbc22e83ccc61821db92e2704b501115e16aa2e5f1f3",
             "scores": {
               "silhouette": 0.1165,
-              "material": 0.7882,
+              "material": 0.7883,
               "lighting": 0.1924
             }
           },
